@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAGペット完全ガイド | 全70ペットの価値、特性、ティア</title>
+  <meta name="description" content="Grow a Gardenの全70ペットの完全リスト。価値、特性、ティア情報でゲームプレイ戦略を最適化しよう。毎日更新！">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Tier Colors */
+      --color-common: #6b7280;
+      --color-uncommon: #10b981;
+      --color-rare: #3b82f6;
+      --color-legendary: #f59e0b;
+      --color-mythical: #ec4899;
+      --color-divine: #8b5cf6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .stats-summary {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      display: block;
+    }
+
+    .stat-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .search-filter {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 1rem;
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      color: var(--color-text);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .filter-label {
+      color: var(--color-text);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      color: var(--color-text);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 0.9rem;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+
+    .pets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem;
+    }
+
+    .pet-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .pet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+    }
+
+    .pet-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .pet-icon {
+      font-size: 2.5rem;
+    }
+
+    .pet-name {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .tier-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .tier-badge.divine { background: rgba(139, 92, 246, 0.2); color: var(--color-divine); }
+    .tier-badge.mythical { background: rgba(236, 72, 153, 0.2); color: var(--color-mythical); }
+    .tier-badge.legendary { background: rgba(245, 158, 11, 0.2); color: var(--color-legendary); }
+    .tier-badge.rare { background: rgba(59, 130, 246, 0.2); color: var(--color-rare); }
+    .tier-badge.uncommon { background: rgba(16, 185, 129, 0.2); color: var(--color-uncommon); }
+    .tier-badge.common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+
+    .pet-trait {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      border-left: 3px solid var(--color-accent);
+    }
+
+    .trait-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .trait-description {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .pet-details {
+      display: grid;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .detail-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .detail-value {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+
+    .obtainable-yes {
+      color: #4caf50;
+    }
+
+    .obtainable-no {
+      color: #f44336;
+    }
+
+    .result-count {
+      text-align: center;
+      color: var(--color-subtext);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .pets-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-row {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .filter-buttons {
+        gap: 0.5rem;
+      }
+
+      .filter-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="value-list.html" class="back-link">
+      ← 価値リストに戻る
+    </a>
+
+    <div class="header">
+      <h1>🐾 GAGペット完全ガイド</h1>
+      <p>全ペットのリストと価値、特性、ティア情報。ゲームプレイ戦略を最適化するためのすべてのペットを発見しよう。毎日更新中！</p>
+    </div>
+
+    <div class="stats-summary">
+      <h2 style="color: var(--color-accent); margin-bottom: 1rem;">ペット統計サマリー</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">70</span>
+          <div class="stat-label">総ペット数</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">58</span>
+          <div class="stat-label">カテゴリ数</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">7</span>
+          <div class="stat-label">ティア数</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">55</span>
+          <div class="stat-label">入手可能</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-filter">
+      <input type="text" class="search-input" placeholder="ペット名、特性、ティアで検索..." id="searchInput">
+      
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label">カテゴリ</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">全カテゴリ</button>
+            <button class="filter-btn" data-category="bird">鳥類</button>
+            <button class="filter-btn" data-category="mammal">哺乳類</button>
+            <button class="filter-btn" data-category="insect">昆虫</button>
+            <button class="filter-btn" data-category="aquatic">水生</button>
+          </div>
+        </div>
+        
+        <div class="filter-group">
+          <label class="filter-label">ティア</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-tier="all">全ティア</button>
+            <button class="filter-btn" data-tier="divine">Divine</button>
+            <button class="filter-btn" data-tier="mythical">Mythical</button>
+            <button class="filter-btn" data-tier="legendary">Legendary</button>
+            <button class="filter-btn" data-tier="rare">Rare</button>
+            <button class="filter-btn" data-tier="uncommon">Uncommon</button>
+            <button class="filter-btn" data-tier="common">Common</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label">入手可能性</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-obtainable="all">すべて</button>
+            <button class="filter-btn" data-obtainable="yes">入手可能</button>
+            <button class="filter-btn" data-obtainable="no">入手不可</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-count" id="resultCount">70ペット利用可能</div>
+
+    <div class="pets-grid" id="petsGrid">
+      <!-- Pets will be dynamically loaded here -->
+    </div>
+  </div>
+
+  <script>
+    // Pet data based on the original site
+    const petsData = [
+      {
+        name: 'ブラッドオウル',
+        icon: '🦉',
+        tier: 'divine',
+        category: 'bird',
+        trait: 'すべてのアクティブペットの経験値獲得を毎秒0.50 XP以上パッシブに増加させます。',
+        obtainable: false
+      },
+      {
+        name: 'トンボ',
+        icon: '🦋',
+        tier: 'divine',
+        category: 'insect',
+        trait: 'およそ5分ごとに1つのランダムな作物を金に変えます。',
+        obtainable: true
+      },
+      {
+        name: 'クイーンビー',
+        icon: '🐝',
+        tier: 'divine',
+        category: 'insect',
+        trait: '25分ごとに果実を受粉し、最も長いクールダウンが残っているペットのアビリティクールダウンを完全にリフレッシュします。',
+        obtainable: true
+      },
+      {
+        name: 'ディスコビー',
+        icon: '🕺',
+        tier: 'divine',
+        category: 'insect',
+        trait: 'およそ15分ごとに、近くの果実に「ディスコ」変異を適用する12%のチャンスがあります。',
+        obtainable: true
+      },
+      {
+        name: 'アライグマ',
+        icon: '🦝',
+        tier: 'divine',
+        category: 'mammal',
+        trait: '15分ごとに他のプレイヤーの区画を訪問してランダムな作物を複製し、所有者に持ち帰ります。',
+        obtainable: true
+      },
+      {
+        name: 'ナイトオウル',
+        icon: '🦉',
+        tier: 'divine',
+        category: 'bird',
+        trait: 'すべてのアクティブペットの経験値獲得を毎秒0.20 XP以上パッシブに増加させます。',
+        obtainable: true
+      },
+      {
+        name: 'ブラッドキウイ',
+        icon: '🥝',
+        tier: 'mythical',
+        category: 'bird',
+        trait: '毎分、最長持続時間の卵の孵化時間を45秒短縮し、孵化速度を20%向上させます。',
+        obtainable: false
+      },
+      {
+        name: '茶色ネズミ',
+        icon: '🐭',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: '8分ごとに750の自身の経験値を獲得し、プレイヤーのジャンプ高度を10%増加させます。',
+        obtainable: true
+      },
+      {
+        name: 'イモムシ',
+        icon: '🐛',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '種から育てられたすべての葉物植物を1.65倍速く成長させます。',
+        obtainable: true
+      },
+      {
+        name: 'チキンゾンビ',
+        icon: '🐔',
+        tier: 'mythical',
+        category: 'bird',
+        trait: '30分ごとに果実に「ゾンビ化」変異を適用する20%のチャンスがあり、卵の孵化速度を10%パッシブに増加させます。',
+        obtainable: false
+      },
+      {
+        name: '調理済みフクロウ',
+        icon: '🦉',
+        tier: 'mythical',
+        category: 'bird',
+        trait: '15分ごとに「焦げ」または「調理済み」変異を適用する15.35%のチャンスがあり、すべてのアクティブペットのXP獲得を0.17/s向上させます。',
+        obtainable: false
+      },
+      {
+        name: 'ホタル',
+        icon: '✨',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'およそ80秒ごとに、近くの作物に「電撃」変異を適用する3%のチャンスがあります。',
+        obtainable: false
+      },
+      {
+        name: 'ジャイアントアント',
+        icon: '🐜',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '収穫された作物が複製される約10%のチャンスを提供し、希少なアイテムの場合はより低いチャンスです。',
+        obtainable: true
+      },
+      {
+        name: 'ゴールデンビー',
+        icon: '🐝',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '時々果実を受粉し、収穫された果実が金に変わるチャンスを提供します。',
+        obtainable: false
+      },
+      {
+        name: '灰色ネズミ',
+        icon: '🐭',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: '10分ごとに500の自身の経験値を獲得し、プレイヤーの移動速度を10%増加させます。',
+        obtainable: true
+      },
+      {
+        name: 'フクロウ',
+        icon: '🦉',
+        tier: 'mythical',
+        category: 'bird',
+        trait: '他のすべてのアクティブペットの経験値獲得を約0.20 XP/秒パッシブに向上させます。',
+        obtainable: false
+      },
+      {
+        name: 'カマキリ',
+        icon: '🦂',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '80秒ごとに約10秒間祈り、10スタッド半径内の作物に約1.5倍の変異チャンスを与えます。',
+        obtainable: true
+      },
+      {
+        name: 'アカギツネ',
+        icon: '🦊',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: '8分ごとに他のプレイヤーの庭園から種を複製しようと試み、所有者に与えます。',
+        obtainable: true
+      },
+      {
+        name: 'レッドジャイアントアント',
+        icon: '🐜',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '収穫された作物を複製する5%のチャンスを与え、果実タイプの作物には追加で5%のチャンスがあります。',
+        obtainable: true
+      },
+      {
+        name: 'カタツムリ',
+        icon: '🐌',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '収穫された植物が種を落とす追加の5%のチャンスを提供し、希少な植物の場合はより低いチャンスです。',
+        obtainable: true
+      },
+      {
+        name: 'リス',
+        icon: '🐿️',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: '植えた後に種を保持する2.5%のチャンスを与え、希少な作物の場合はチャンスが減少します。',
+        obtainable: true
+      },
+      {
+        name: 'ベアビー',
+        icon: '🐻',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '25分ごとに近くの果実に「ハニーグレーズ」変異を適用し、5倍の価値乗数を追加します。',
+        obtainable: true
+      },
+      {
+        name: 'バタフライ',
+        icon: '🦋',
+        tier: 'mythical',
+        category: 'insect',
+        trait: '30分ごとに5つ以上の変異を持つ非お気に入り果実を「レインボー」果実に変換します。',
+        obtainable: true
+      },
+      {
+        name: 'エコーフロッグ',
+        icon: '🐸',
+        tier: 'mythical',
+        category: 'aquatic',
+        trait: 'およそ10分ごとに、ランダムな近くの植物の成長を24時間進めます。',
+        obtainable: true
+      },
+      {
+        name: 'パックビー',
+        icon: '🐝',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'プレイヤーのバックパックインベントリサイズを25増加させ、ペットが年をとるにつれてボーナスが増加します。',
+        obtainable: true
+      },
+      {
+        name: 'ブラッドハリネズミ',
+        icon: '🦔',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'すべてのトゲのある果実に約2倍のサイズボーナスと1.17倍のバリアントチャンスボーナスを与えます。',
+        obtainable: false
+      },
+      {
+        name: '牛',
+        icon: '🐄',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: '8スタッド半径内のすべての植物を1.12倍速く成長させます。',
+        obtainable: false
+      },
+      {
+        name: 'タランチュラホーク',
+        icon: '🕷️',
+        tier: 'legendary',
+        category: 'insect',
+        trait: '25分ごとに果実を受粉し、5分ごとにランダムなペットのアビリティクールダウンを80秒進めます。',
+        obtainable: true
+      },
+      {
+        name: 'カメ',
+        icon: '🐢',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: 'すべてのアクティブスプリンクラーの持続時間を約20%パッシブに増加させます。',
+        obtainable: true
+      },
+      {
+        name: 'ペタルビー',
+        icon: '🐝',
+        tier: 'legendary',
+        category: 'insect',
+        trait: '25分ごとに果実を受粉し、収穫された花タイプの植物が残る約1%のチャンスを提供します。',
+        obtainable: true
+      },
+      {
+        name: 'ガ',
+        icon: '🦋',
+        tier: 'legendary',
+        category: 'insect',
+        trait: '13分ごとにランダムなペットに歌うことで100%の空腹を回復します。',
+        obtainable: true
+      },
+      {
+        name: 'ムーンキャット',
+        icon: '🐱',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: '毎分20秒間昼寝して近くの新しい果実のサイズを1.5倍向上させ、収穫された月タイプの果実が残る6%のチャンスを提供します。',
+        obtainable: true
+      },
+      {
+        name: 'カエル',
+        icon: '🐸',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: 'およそ20分ごとに、ランダムな近くの植物の成長を24時間進めます。',
+        obtainable: true
+      },
+      {
+        name: 'モグラ',
+        icon: '🐹',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'およそ80秒ごとに宝を掘り、シェクルや様々な装備アイテムを発掘します。',
+        obtainable: true
+      },
+      {
+        name: 'パンダ',
+        icon: '🐼',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: '3分ごとに庭園から竹の植物を食べ、約1.5倍の価値で自動的に売却します。',
+        obtainable: false
+      },
+      {
+        name: 'ホッキョクグマ',
+        icon: '🐻‍❄️',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'およそ90秒ごとに、近くの作物に「冷却」または「凍結」変異を適用する10%のチャンスがあります。',
+        obtainable: false
+      },
+      {
+        name: 'ラッコ',
+        icon: '🦦',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: '30秒ごとに近くの植物に水をやって成長を早めます。',
+        obtainable: false
+      },
+      {
+        name: 'シルバーモンキー',
+        icon: '🐒',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: '売却時に作物をインベントリに返金する8%のチャンスを提供し、希少な作物の場合はより低いチャンスです。',
+        obtainable: false
+      },
+      {
+        name: 'サル',
+        icon: '🐵',
+        tier: 'rare',
+        category: 'mammal',
+        trait: '売却時に果実をインベントリに返金する約2.5%のチャンスを与え、希少な果実の場合はより低いチャンスです。',
+        obtainable: true
+      },
+      {
+        name: 'オレンジタビー',
+        icon: '🐱',
+        tier: 'rare',
+        category: 'mammal',
+        trait: '90秒ごとに15秒間昼寝し、15スタッド半径内の新しい果実を1.5倍大きく成長させます。',
+        obtainable: true
+      },
+      {
+        name: 'ブタ',
+        icon: '🐷',
+        tier: 'rare',
+        category: 'mammal',
+        trait: '118秒ごとに15秒間のオーラを放出し、15スタッド内の植物に変異した果実を成長させる2倍のチャンスを与えます。',
+        obtainable: true
+      },
+      {
+        name: 'オンドリ',
+        icon: '🐓',
+        tier: 'rare',
+        category: 'bird',
+        trait: 'すべての卵の孵化速度を約20%パッシブに増加させます。',
+        obtainable: true
+      },
+      {
+        name: 'まだら鹿',
+        icon: '🦌',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'ベリー植物が収穫後に消失する代わりに残る5%のチャンスを提供します。',
+        obtainable: true
+      },
+      {
+        name: 'フラミンゴ',
+        icon: '🦩',
+        tier: 'rare',
+        category: 'bird',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'オオハシ',
+        icon: '🦜',
+        tier: 'rare',
+        category: 'bird',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'ウミガメ',
+        icon: '🐢',
+        tier: 'rare',
+        category: 'aquatic',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'オランウータン',
+        icon: '🦧',
+        tier: 'rare',
+        category: 'mammal',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'アザラシ',
+        icon: '🦭',
+        tier: 'rare',
+        category: 'aquatic',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'ミツバチ',
+        icon: '🐝',
+        tier: 'rare',
+        category: 'insect',
+        trait: 'およそ20分ごとに近くの果実に「受粉」変異を適用します。',
+        obtainable: true
+      },
+      {
+        name: 'スズメバチ',
+        icon: '🐝',
+        tier: 'rare',
+        category: 'insect',
+        trait: '30分ごとに果実を受粉し、10分ごとにランダムなペットを刺してアビリティクールダウンを60秒進めます。',
+        obtainable: true
+      },
+      {
+        name: 'ハリネズミ',
+        icon: '🦔',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'サボテン、ドリアン、パイナップルなどのトゲのある果実に約1.5倍のサイズボーナスを時々与えます。',
+        obtainable: true
+      },
+      {
+        name: 'キウイ',
+        icon: '🥝',
+        tier: 'rare',
+        category: 'bird',
+        trait: '毎分、最も時間が残っている卵の残り孵化時間を25秒短縮します。',
+        obtainable: true
+      },
+      {
+        name: 'ハチ',
+        icon: '🐝',
+        tier: 'uncommon',
+        category: 'insect',
+        trait: 'およそ25分ごとに近くの果実に飛んで「受粉」変異を適用します。',
+        obtainable: true
+      },
+      {
+        name: '黒ウサギ',
+        icon: '🐰',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: '40秒ごとに庭園からニンジンまたはチョコレートニンジンを見つけて食べ、1.5倍の価値で自動的に売却します。',
+        obtainable: true
+      },
+      {
+        name: '猫',
+        icon: '🐱',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: '80秒ごとに10秒間昼寝し、10スタッド半径内の新しい果実を1.25倍大きく成長させます。',
+        obtainable: true
+      },
+      {
+        name: 'ニワトリ',
+        icon: '🐔',
+        tier: 'uncommon',
+        category: 'bird',
+        trait: 'すべての卵の孵化速度を約10%パッシブに増加させます。',
+        obtainable: true
+      },
+      {
+        name: '鹿',
+        icon: '🦌',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: '収穫されたベリー植物が自動的に再植栽する3%のチャンスを提供します。',
+        obtainable: true
+      },
+      {
+        name: 'ヒトデ',
+        icon: '⭐',
+        tier: 'common',
+        category: 'aquatic',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'カニ',
+        icon: '🦀',
+        tier: 'common',
+        category: 'aquatic',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'カモメ',
+        icon: '🕊️',
+        tier: 'common',
+        category: 'bird',
+        trait: '特性情報なし',
+        obtainable: true
+      },
+      {
+        name: 'ウサギ',
+        icon: '🐰',
+        tier: 'common',
+        category: 'mammal',
+        trait: '40秒ごとに庭園からニンジンまたはチョコレートニンジンを食べ、1.5倍の価値で自動的に売却します。',
+        obtainable: true
+      },
+      {
+        name: '犬',
+        icon: '🐕',
+        tier: 'common',
+        category: 'mammal',
+        trait: '60秒ごとに種ショップからランダムな種を掘り起こす5%のチャンスがあります。',
+        obtainable: true
+      },
+      {
+        name: 'ゴールデンラブ',
+        icon: '🐕',
+        tier: 'common',
+        category: 'mammal',
+        trait: '60秒ごとに種ショップからランダムな種を掘り起こす10%のチャンスがあります。',
+        obtainable: true
+      }
+    ];
+
+    class PetsApp {
+      constructor() {
+        this.pets = petsData;
+        this.filteredPets = [...this.pets];
+        this.currentFilters = {
+          search: '',
+          category: 'all',
+          tier: 'all',
+          obtainable: 'all'
+        };
+        this.init();
+      }
+
+      init() {
+        this.renderPets();
+        this.bindEvents();
+        this.updateResultCount();
+      }
+
+      bindEvents() {
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', (e) => {
+          this.currentFilters.search = e.target.value;
+          this.applyFilters();
+        });
+
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const filterType = e.target.dataset.category ? 'category' : 
+                              e.target.dataset.tier ? 'tier' : 'obtainable';
+            const filterValue = e.target.dataset.category || e.target.dataset.tier || e.target.dataset.obtainable;
+            
+            this.currentFilters[filterType] = filterValue;
+            
+            // Update active button in the same group
+            const group = e.target.closest('.filter-group');
+            group.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            e.target.classList.add('active');
+            
+            this.applyFilters();
+          });
+        });
+      }
+
+      applyFilters() {
+        this.filteredPets = this.pets.filter(pet => {
+          const matchesSearch = this.currentFilters.search === '' || 
+            pet.name.toLowerCase().includes(this.currentFilters.search.toLowerCase()) ||
+            pet.trait.toLowerCase().includes(this.currentFilters.search.toLowerCase()) ||
+            pet.tier.toLowerCase().includes(this.currentFilters.search.toLowerCase());
+
+          const matchesCategory = this.currentFilters.category === 'all' || 
+            pet.category === this.currentFilters.category;
+
+          const matchesTier = this.currentFilters.tier === 'all' || 
+            pet.tier === this.currentFilters.tier;
+
+          const matchesObtainable = this.currentFilters.obtainable === 'all' || 
+            (this.currentFilters.obtainable === 'yes' && pet.obtainable) ||
+            (this.currentFilters.obtainable === 'no' && !pet.obtainable);
+
+          return matchesSearch && matchesCategory && matchesTier && matchesObtainable;
+        });
+
+        this.renderPets();
+        this.updateResultCount();
+      }
+
+      updateResultCount() {
+        const count = document.getElementById('resultCount');
+        count.textContent = `${this.filteredPets.length}ペット利用可能`;
+      }
+
+      renderPets() {
+        const grid = document.getElementById('petsGrid');
+        
+        if (this.filteredPets.length === 0) {
+          grid.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; color: var(--color-subtext); padding: 3rem;">
+              <h3>該当するペットが見つかりませんでした</h3>
+              <p>検索条件を変更してお試しください。</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = this.filteredPets.map(pet => this.createPetCard(pet)).join('');
+      }
+
+      createPetCard(pet) {
+        return `
+          <div class="pet-card">
+            <div class="tier-badge ${pet.tier}">${this.getTierLabel(pet.tier)}</div>
+            
+            <div class="pet-header">
+              <span class="pet-icon">${pet.icon}</span>
+              <h3 class="pet-name">${pet.name}</h3>
+            </div>
+
+            <div class="pet-trait">
+              <div class="trait-title">特性:</div>
+              <div class="trait-description">${pet.trait}</div>
+            </div>
+
+            <div class="pet-details">
+              <div class="detail-row">
+                <span class="detail-label">入手可能:</span>
+                <span class="detail-value ${pet.obtainable ? 'obtainable-yes' : 'obtainable-no'}">
+                  ${pet.obtainable ? 'はい' : 'いいえ'}
+                </span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      getTierLabel(tier) {
+        const labels = {
+          divine: 'Divine',
+          mythical: 'Mythical',
+          legendary: 'Legendary',
+          rare: 'Rare',
+          uncommon: 'Uncommon',
+          common: 'Common'
+        };
+        return labels[tier] || tier;
+      }
+    }
+
+    // Initialize the app
+    document.addEventListener('DOMContentLoaded', () => {
+      new PetsApp();
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">プライバシーポリシー</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">利用規約</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">権限について</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">ホーム</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG料理レシピ完全ガイド. All rights reserved. | 🔒 プライバシー保護
+    </p>
+  </footer>
+</body>
+</html>

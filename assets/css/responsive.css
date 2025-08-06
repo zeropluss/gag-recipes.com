@@ -1,0 +1,467 @@
+/* ==========================================================================
+   GAG Recipes - Responsive Design
+   ========================================================================== */
+
+/* ==========================================================================
+   Mobile First Approach - Base styles are mobile
+   ========================================================================== */
+
+/* Extra Small Devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .hero-stats {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .recipe-preview-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 250px;
+  }
+  
+  .nav-container {
+    padding: var(--space-3) var(--space-4);
+  }
+  
+  .brand-logo {
+    height: 36px;
+    max-width: 90px;
+  }
+  
+  .footer-logo {
+    height: 48px;
+    max-width: 120px;
+  }
+  
+  .footer-brand {
+    align-items: center;
+    text-align: center;
+  }
+}
+  
+  .section-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .calculator-panel,
+  .calculation-result {
+    padding: var(--space-6);
+  }
+  
+  .recipe-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filter-group {
+    min-width: auto;
+  }
+  
+  .search-input {
+    min-width: auto;
+  }
+}
+
+/* Small Devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+  
+  .hero-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-4);
+  }
+  
+  .recipe-filters {
+    justify-content: flex-start;
+  }
+}
+
+/* Medium Devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+  
+  /* Navigation */
+  .nav-menu {
+    display: block;
+  }
+  
+  .nav-toggle {
+    display: none;
+  }
+  
+  /* Hero Section */
+  .hero-container {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-16);
+    text-align: left;
+  }
+  
+  .hero-content {
+    text-align: left;
+  }
+  
+  .hero-stats {
+    justify-content: flex-start;
+  }
+  
+  .hero-actions {
+    justify-content: flex-start;
+  }
+  
+  .recipe-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 300px;
+  }
+  
+  /* Sections */
+  .recipes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .guide-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .tips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+  
+  /* Calculator responsive */
+  .mutation-options {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Large Devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+  
+  .hero-title {
+    font-size: var(--text-5xl);
+  }
+  
+  .recipes-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .tips-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Extra Large Devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+  
+  .calculator-container {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* Extra Extra Large Devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+/* ==========================================================================
+   Specific Component Responsive Behavior
+   ========================================================================== */
+
+/* Recipe Cards Responsive */
+@media (max-width: 767.98px) {
+  .recipe-card {
+    padding: var(--space-4);
+  }
+  
+  .recipe-header {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+  }
+  
+  .recipe-icon {
+    margin-right: 0;
+    margin-bottom: var(--space-2);
+    align-self: center;
+  }
+  
+  .recipe-meta {
+    justify-content: center;
+  }
+  
+  .recipe-rewards {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+}
+
+/* Guide Cards Responsive */
+@media (max-width: 767.98px) {
+  .guide-card {
+    padding: var(--space-6);
+    text-align: center;
+  }
+  
+  .guide-points {
+    text-align: left;
+  }
+}
+
+/* Tips Cards Responsive */
+@media (max-width: 767.98px) {
+  .tip-card {
+    text-align: center;
+  }
+}
+
+/* Calculator Responsive */
+@media (max-width: 1023.98px) {
+  .calculator-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .mutation-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ingredient-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+  
+  .calculator-panel,
+  .calculation-result {
+    padding: var(--space-4);
+  }
+}
+
+/* Navigation Responsive */
+@media (max-width: 767.98px) {
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: rgba(10, 10, 10, 0.98);
+    backdrop-filter: blur(10px);
+    padding: var(--space-6);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-normal);
+    z-index: var(--z-dropdown);
+  }
+  
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .nav-link {
+    padding: var(--space-4);
+    text-align: center;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+  }
+  
+  .nav-toggle {
+    display: flex;
+  }
+  
+  .nav-toggle.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  
+  .nav-toggle.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .nav-toggle.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+  }
+}
+
+/* FAQ Responsive */
+@media (max-width: 767.98px) {
+  .faq-question {
+    padding: var(--space-4);
+    font-size: var(--text-base);
+  }
+  
+  .faq-answer p {
+    padding: 0 var(--space-4) var(--space-4);
+  }
+}
+
+/* Footer Responsive */
+@media (max-width: 767.98px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+}
+
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
+
+@media print {
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  .header,
+  .nav-toggle,
+  .footer,
+  .btn,
+  .calculator-section {
+    display: none !important;
+  }
+  
+  .hero-section {
+    background: white !important;
+    color: black !important;
+    padding: var(--space-8) 0;
+  }
+  
+  .hero-title,
+  .section-title {
+    color: black !important;
+    background: none !important;
+    -webkit-text-fill-color: black !important;
+  }
+  
+  .recipe-card,
+  .guide-card,
+  .tip-card {
+    border: 1px solid #ccc !important;
+    break-inside: avoid;
+    margin-bottom: var(--space-4);
+  }
+  
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+  
+  .container {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   High DPI / Retina Display Support
+   ========================================================================== */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize for high DPI displays */
+  .brand-icon,
+  .recipe-icon {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* ==========================================================================
+   Landscape Orientation Specific Styles
+   ========================================================================== */
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero-section {
+    padding: calc(80px + var(--space-8)) var(--space-4) var(--space-8);
+  }
+  
+  .hero-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .hero-stats {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Dark Mode Support (if system preference changes)
+   ========================================================================== */
+
+@media (prefers-color-scheme: light) {
+  /* Override for users who prefer light mode */
+  /* Currently maintaining dark theme as per design requirements */
+}
+
+/* ==========================================================================
+   Motion Preferences
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section {
+    animation: none;
+  }
+  
+  .recipe-card:hover,
+  .guide-card:hover,
+  .tip-card:hover,
+  .btn:hover {
+    transform: none;
+  }
+  
+  .recipe-card::before,
+  .guide-card::before {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Container Queries (Future-proofing)
+   ========================================================================== */
+
+@supports (container-type: inline-size) {
+  .recipe-card {
+    container-type: inline-size;
+  }
+  
+  @container (max-width: 300px) {
+    .recipe-header {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .recipe-icon {
+      margin-right: 0;
+      margin-bottom: var(--space-2);
+    }
+  }
+}

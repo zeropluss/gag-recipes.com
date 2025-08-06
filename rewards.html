@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG料理報酬システム完全ガイド | 全報酬アイテムとレア度解説</title>
+  <meta name="description" content="Grow a Garden（GAG）の料理報酬システムを完全解説。Chris P.の報酬、レア度別アイテム、プリズマティック報酬まで全て網羅。">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Rarity Colors */
+      --color-common: #6b7280;
+      --color-uncommon: #10b981;
+      --color-rare: #3b82f6;
+      --color-legendary: #f59e0b;
+      --color-mythical: #ec4899;
+      --color-divine: #8b5cf6;
+      --color-prismatic: linear-gradient(45deg, #ff6b9d, #4ecdc4, #45b7d1, #f39c12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .header p {
+      color: var(--color-subtext);
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .section {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .section-title {
+      color: var(--color-accent);
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .rarity-guide {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .rarity-card {
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 8px;
+      padding: 1.5rem;
+      border-left: 4px solid;
+    }
+
+    .rarity-card.common { border-left-color: var(--color-common); }
+    .rarity-card.uncommon { border-left-color: var(--color-uncommon); }
+    .rarity-card.rare { border-left-color: var(--color-rare); }
+    .rarity-card.legendary { border-left-color: var(--color-legendary); }
+    .rarity-card.mythical { border-left-color: var(--color-mythical); }
+    .rarity-card.divine { border-left-color: var(--color-divine); }
+    .rarity-card.prismatic { 
+      border-left: 4px solid;
+      border-image: linear-gradient(45deg, #ff6b9d, #4ecdc4, #45b7d1, #f39c12) 1;
+    }
+
+    .rarity-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .rarity-title.common { color: var(--color-common); }
+    .rarity-title.uncommon { color: var(--color-uncommon); }
+    .rarity-title.rare { color: var(--color-rare); }
+    .rarity-title.legendary { color: var(--color-legendary); }
+    .rarity-title.mythical { color: var(--color-mythical); }
+    .rarity-title.divine { color: var(--color-divine); }
+    .rarity-title.prismatic { 
+      background: var(--color-prismatic);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .rarity-description {
+      color: var(--color-subtext);
+      margin-bottom: 1rem;
+    }
+
+    .reward-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .reward-tag {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+    }
+
+    .rewards-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+    }
+
+    .rewards-table th,
+    .rewards-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .rewards-table th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--color-accent);
+      font-weight: 600;
+    }
+
+    .reward-icon {
+      font-size: 1.5rem;
+      margin-right: 0.5rem;
+    }
+
+    .reward-name {
+      font-weight: 500;
+    }
+
+    .reward-rarity {
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .reward-rarity.common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+    .reward-rarity.uncommon { background: rgba(16, 185, 129, 0.2); color: var(--color-uncommon); }
+    .reward-rarity.rare { background: rgba(59, 130, 246, 0.2); color: var(--color-rare); }
+    .reward-rarity.legendary { background: rgba(245, 158, 11, 0.2); color: var(--color-legendary); }
+    .reward-rarity.mythical { background: rgba(236, 72, 153, 0.2); color: var(--color-mythical); }
+    .reward-rarity.divine { background: rgba(139, 92, 246, 0.2); color: var(--color-divine); }
+    .reward-rarity.prismatic { 
+      background: rgba(255, 107, 157, 0.2); 
+      color: var(--color-accent);
+    }
+
+    .special-badge {
+      background: var(--color-accent);
+      color: white;
+      padding: 0.25rem 0.5rem;
+      border-radius: 10px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      margin-left: 0.5rem;
+    }
+
+    .chris-schedule {
+      background: rgba(255, 107, 157, 0.1);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .schedule-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .schedule-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .schedule-time {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .schedule-dish {
+      font-size: 2rem;
+      margin: 0.5rem 0;
+    }
+
+    .schedule-reward {
+      color: var(--color-accent);
+      font-size: 0.9rem;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .tip-card {
+      background: rgba(76, 175, 80, 0.1);
+      border-left: 4px solid #4caf50;
+      padding: 1.5rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .tip-title {
+      color: #4caf50;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tip-description {
+      color: var(--color-subtext);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .rewards-table {
+        font-size: 0.9rem;
+      }
+
+      .rewards-table th,
+      .rewards-table td {
+        padding: 0.75rem 0.5rem;
+      }
+
+      .rarity-guide {
+        grid-template-columns: 1fr;
+      }
+
+      .schedule-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← メインページに戻る
+    </a>
+
+    <div class="header">
+      <h1>GAG料理報酬システム完全ガイド</h1>
+      <p>Grow a Gardenの料理報酬システムを完全解説。Chris P.の注文報酬からレア度別アイテムまで、より良い報酬を獲得するためのすべての情報を網羅します。</p>
+    </div>
+
+    <!-- Rarity Guide -->
+    <div class="section">
+      <h2 class="section-title">🌟 GAGレシピレア度ガイド</h2>
+      <p style="color: var(--color-subtext); margin-bottom: 1.5rem;">
+        料理のレア度が高いほど、より良い報酬を獲得できます。各レア度の特徴と期待できる報酬を理解しましょう。
+      </p>
+      
+      <div class="rarity-guide">
+        <div class="rarity-card common">
+          <h3 class="rarity-title common">ノーマル</h3>
+          <p class="rarity-description">基本的なレシピで作れる一般的な料理。初心者向けの安定した報酬。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">基本シェクル</span>
+            <span class="reward-tag">一般的な種</span>
+            <span class="reward-tag">じょうろ</span>
+          </div>
+        </div>
+
+        <div class="rarity-card rare">
+          <h3 class="rarity-title rare">レア</h3>
+          <p class="rarity-description">少し難しいレシピで作れる価値の高い料理。中級者向けの良い報酬。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">多めのシェクル</span>
+            <span class="reward-tag">レアな種</span>
+            <span class="reward-tag">スピードブースト</span>
+          </div>
+        </div>
+
+        <div class="rarity-card legendary">
+          <h3 class="rarity-title legendary">レジェンダリー</h3>
+          <p class="rarity-description">特別な材料を使った伝説的な料理。上級者向けの貴重な報酬。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">レジェンダリーな種</span>
+            <span class="reward-tag">特別なツール</span>
+            <span class="reward-tag">コスメティック</span>
+          </div>
+        </div>
+
+        <div class="rarity-card mythical">
+          <h3 class="rarity-title mythical">ミシカル</h3>
+          <p class="rarity-description">神話級の材料を使った究極の料理。エキスパート向けの希少な報酬。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">ミシカルな種</span>
+            <span class="reward-tag">限定ペット</span>
+            <span class="reward-tag">希少コスメティック</span>
+          </div>
+        </div>
+
+        <div class="rarity-card divine">
+          <h3 class="rarity-title divine">ディバイン</h3>
+          <p class="rarity-description">神聖な力を持つ最高級の料理。マスター向けの特別な報酬。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">ディバインな種</span>
+            <span class="reward-tag">ユニークペット</span>
+            <span class="reward-tag">特殊効果</span>
+          </div>
+        </div>
+
+        <div class="rarity-card prismatic">
+          <h3 class="rarity-title prismatic">プリズマティック</h3>
+          <p class="rarity-description">虹色に輝く最高峰の料理。最高の報酬と限定アイテムが期待できます。</p>
+          <div class="reward-examples">
+            <span class="reward-tag">グルメシードパック</span>
+            <span class="reward-tag">グルメエッグ</span>
+            <span class="reward-tag">モチマウスペット</span>
+            <span class="reward-tag">タコファーンの種</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- All Rewards Table -->
+    <div class="section">
+      <h2 class="section-title">🎁 全料理イベント報酬一覧</h2>
+      <p style="color: var(--color-subtext); margin-bottom: 1.5rem;">
+        Chris P.のNPCからもらえる全ての報酬アイテムの完全リストです。料理の価値が高いほど、より良い報酬を獲得できます。
+      </p>
+      
+      <table class="rewards-table">
+        <thead>
+          <tr>
+            <th>報酬アイテム</th>
+            <th>レア度</th>
+            <th>説明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="reward-icon">💰</span><span class="reward-name">シェクル</span></td>
+            <td><span class="reward-rarity common">コモン</span></td>
+            <td>基本通貨</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🚿</span><span class="reward-name">5x じょうろ</span></td>
+            <td><span class="reward-rarity common">コモン</span></td>
+            <td>植物の水やり用具</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🔥</span><span class="reward-name">変異スプレー（焦げ）</span></td>
+            <td><span class="reward-rarity common">コモン</span></td>
+            <td>植物を焦げ変異させる</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🍴</span><span class="reward-name">フォークフェンス</span></td>
+            <td><span class="reward-rarity common">コモン</span></td>
+            <td>装飾用フェンス</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">📦</span><span class="reward-name">フードクレート</span></td>
+            <td><span class="reward-rarity uncommon">アンコモン</span></td>
+            <td>食べ物が入った箱</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🔧</span><span class="reward-name">リクレイマー</span></td>
+            <td><span class="reward-rarity uncommon">アンコモン</span></td>
+            <td>特殊ツール</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🌽</span><span class="reward-name">3x トウモロコシの種</span></td>
+            <td><span class="reward-rarity uncommon">アンコモン</span></td>
+            <td>基本作物の種</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">💧</span><span class="reward-name">アドバンススプリンクラー</span></td>
+            <td><span class="reward-rarity rare">レア</span></td>
+            <td>自動散水システム</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🎁</span><span class="reward-name">グルメシードパック</span><span class="special-badge">特別</span></td>
+            <td><span class="reward-rarity rare">レア</span></td>
+            <td>高級な種のセット</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🥬</span><span class="reward-name">アーティチョーク</span></td>
+            <td><span class="reward-rarity rare">レア</span></td>
+            <td>特殊野菜</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🥚</span><span class="reward-name">グルメエッグ</span><span class="special-badge">特別</span></td>
+            <td><span class="reward-rarity legendary">レジェンダリー</span></td>
+            <td>高級なペットエッグ</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🧸</span><span class="reward-name">2x 小さなおもちゃ</span></td>
+            <td><span class="reward-rarity legendary">レジェンダリー</span></td>
+            <td>装飾用アイテム</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🍯</span><span class="reward-name">2x 変異スプレー（ハニーグレーズ）</span></td>
+            <td><span class="reward-rarity legendary">レジェンダリー</span></td>
+            <td>ハニーグレーズ変異用</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🥨</span><span class="reward-name">プレッツェルカート</span></td>
+            <td><span class="reward-rarity mythical">ミシカル</span></td>
+            <td>装飾用カート</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🎮</span><span class="reward-name">ミディアムおもちゃ</span></td>
+            <td><span class="reward-rarity mythical">ミシカル</span></td>
+            <td>中サイズの装飾品</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🎁</span><span class="reward-name">2x グルメシードパック</span></td>
+            <td><span class="reward-rarity mythical">ミシカル</span></td>
+            <td>高級種セット×2</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🍳</span><span class="reward-name">3x 変異スプレー（フライド）</span></td>
+            <td><span class="reward-rarity divine">ディバイン</span></td>
+            <td>フライド変異用×3</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">💎</span><span class="reward-name">ペットシャード（フライド）</span><span class="special-badge">特別</span></td>
+            <td><span class="reward-rarity divine">ディバイン</span></td>
+            <td>特殊ペット素材</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🐭</span><span class="reward-name">モチマウス</span><span class="special-badge">特別</span></td>
+            <td><span class="reward-rarity divine">ディバイン</span></td>
+            <td>限定ペット</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🌮</span><span class="reward-name">タコファーン</span><span class="special-badge">特別</span></td>
+            <td><span class="reward-rarity prismatic">プリズマティック</span></td>
+            <td>最高級植物</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🎁</span><span class="reward-name">4x グルメシードパック</span></td>
+            <td><span class="reward-rarity prismatic">プリズマティック</span></td>
+            <td>最高級種セット×4</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🥚</span><span class="reward-name">3x グルメエッグ</span></td>
+            <td><span class="reward-rarity prismatic">プリズマティック</span></td>
+            <td>高級ペットエッグ×3</td>
+          </tr>
+          <tr>
+            <td><span class="reward-icon">🥞</span><span class="reward-name">パンケーキスタック</span></td>
+            <td><span class="reward-rarity prismatic">プリズマティック</span></td>
+            <td>装飾用食べ物</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Chris P Schedule -->
+    <div class="section">
+      <h2 class="section-title">🐷 Chris P.の毎日スケジュール</h2>
+      <p style="color: var(--color-subtext); margin-bottom: 1rem;">
+        Chris P.は時間帯によって欲しがる料理が変わります。適切なタイミングで正しい料理を渡すことで、特別なボーナス報酬を獲得できます。
+      </p>
+      
+      <div class="chris-schedule">
+        <div class="schedule-title">今日の注文スケジュール</div>
+        <div class="schedule-grid">
+          <div class="schedule-item">
+            <div class="schedule-time">現在 - 12:00 PM</div>
+            <div class="schedule-dish">🍕</div>
+            <div style="font-weight: 600; margin: 0.5rem 0;">ピザ</div>
+            <div class="schedule-reward">2倍報酬</div>
+          </div>
+          <div class="schedule-item">
+            <div class="schedule-time">12:00 PM - 6:00 PM</div>
+            <div class="schedule-dish">🍣</div>
+            <div style="font-weight: 600; margin: 0.5rem 0;">寿司</div>
+            <div class="schedule-reward">モチマウスペット</div>
+          </div>
+          <div class="schedule-item">
+            <div class="schedule-time">6:00 PM - 12:00 AM</div>
+            <div class="schedule-dish">🎂</div>
+            <div style="font-weight: 600; margin: 0.5rem 0;">ケーキ</div>
+            <div class="schedule-reward">グルメエッグ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pro Tips -->
+    <div class="section">
+      <h2 class="section-title">💡 より良い報酬を獲得するためのプロのコツ</h2>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-title">🌱 大きな植物を使用</div>
+          <div class="tip-description">巨大または変異した作物は、より高いレア度の料理とより良い報酬を与えます！変異効果を積極的に活用しましょう。</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">⏰ Chris P.の注文をチェック</div>
+          <div class="tip-description">時間帯に応じて適切なGAG料理レシピを彼に与えて、ボーナス報酬と限定アイテムを獲得しましょう。</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">✨ プリズマティック = 最高</div>
+          <div class="tip-description">ボーンブロッサムや特別な材料を使って、常にプリズマティックGAG料理レシピを目指しましょう。最高の報酬が期待できます。</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">🎯 一貫した報酬</div>
+          <div class="tip-description">コモンレシピでも、シェクルやツールなどの有用なアイテムを安定して獲得できます。継続的な料理が重要です。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Add some interactive elements
+    document.addEventListener('DOMContentLoaded', function() {
+      // Smooth scrolling for back link
+      document.querySelector('.back-link').addEventListener('click', function(e) {
+        if (this.getAttribute('href').startsWith('#')) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+
+      // Add hover effects to reward rows
+      const rewardRows = document.querySelectorAll('.rewards-table tbody tr');
+      rewardRows.forEach(row => {
+        row.addEventListener('mouseenter', function() {
+          this.style.backgroundColor = 'rgba(255, 107, 157, 0.05)';
+          this.style.transform = 'translateX(5px)';
+          this.style.transition = 'all 0.2s ease';
+        });
+        
+        row.addEventListener('mouseleave', function() {
+          this.style.backgroundColor = '';
+          this.style.transform = '';
+        });
+      });
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">プライバシーポリシー</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">利用規約</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">権限について</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">ホーム</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG料理レシピ完全ガイド. All rights reserved. | 🔒 プライバシー保護
+    </p>
+  </footer>
+</body>
+</html>

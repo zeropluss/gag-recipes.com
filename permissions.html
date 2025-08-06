@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>権限について | GAG料理レシピ完全ガイド</title>
+  <meta name="description" content="GAG料理レシピ完全ガイドで使用する権限について。ブラウザ権限、データアクセス、セキュリティについて詳しく説明します。">
+  <meta name="keywords" content="権限, ブラウザ権限, データアクセス, セキュリティ, プライバシー, GAG料理レシピ">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --color-success: #4caf50;
+      --color-warning: #ff9800;
+      --color-danger: #f44336;
+      --color-info: #2196f3;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .last-updated {
+      color: var(--color-muted);
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .content {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-card);
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      color: var(--color-accent);
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--color-accent);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      color: var(--color-text);
+      font-size: 1.2rem;
+      margin: 1.5rem 0 0.75rem 0;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--color-subtext);
+    }
+
+    ul, ol {
+      margin: 1rem 0 1rem 2rem;
+      color: var(--color-subtext);
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .permission-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--color-border);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      margin: 1rem 0;
+      transition: var(--transition);
+    }
+
+    .permission-card:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--color-accent);
+    }
+
+    .permission-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .permission-icon {
+      font-size: 2rem;
+    }
+
+    .permission-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .permission-status {
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-left: auto;
+    }
+
+    .status-required {
+      background: rgba(244, 67, 54, 0.2);
+      color: var(--color-danger);
+    }
+
+    .status-optional {
+      background: rgba(255, 152, 0, 0.2);
+      color: var(--color-warning);
+    }
+
+    .status-none {
+      background: rgba(76, 175, 80, 0.2);
+      color: var(--color-success);
+    }
+
+    .status-automatic {
+      background: rgba(33, 150, 243, 0.2);
+      color: var(--color-info);
+    }
+
+    .highlight-box {
+      background: rgba(76, 175, 80, 0.1);
+      border-left: 4px solid var(--color-success);
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .warning-box {
+      background: rgba(255, 152, 0, 0.1);
+      border-left: 4px solid var(--color-warning);
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .info-box {
+      background: rgba(33, 150, 243, 0.1);
+      border-left: 4px solid var(--color-info);
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .security-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    .security-item {
+      background: rgba(76, 175, 80, 0.1);
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(76, 175, 80, 0.3);
+    }
+
+    .security-item h4 {
+      color: var(--color-success);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem 0;
+      border-top: 1px solid var(--color-border);
+      margin-top: 3rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--color-accent);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--color-text);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .content {
+        padding: 1.5rem;
+      }
+
+      .permission-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .permission-status {
+        margin-left: 0;
+      }
+
+      .security-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-links {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← ホームに戻る
+    </a>
+
+    <div class="header">
+      <h1>🔐 権限について</h1>
+      <div class="last-updated">最終更新日: 2025年1月16日</div>
+    </div>
+
+    <div class="content">
+      <div class="highlight-box">
+        <p><strong>🛡️ 透明性の重視:</strong> GAG料理レシピ完全ガイドは、ユーザーのプライバシーとセキュリティを最優先に考えています。このページでは、当サイトが使用する権限とデータアクセスについて詳しく説明します。</p>
+      </div>
+
+      <h2>📱 ブラウザ権限の概要</h2>
+      
+      <p>当サイトでは、最小限の権限のみを使用し、ユーザーの明示的な許可なしに侵入的な権限を要求することはありません。</p>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">🌐</span>
+          <div>
+            <div class="permission-title">インターネットアクセス</div>
+            <div class="permission-status status-automatic">自動</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> ウェブページの表示、フォントの読み込み、分析データの送信</p>
+        <p><strong>詳細:</strong> すべてのウェブサイトで必要な基本的な権限です。HTTPS暗号化により安全に通信します。</p>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">💾</span>
+          <div>
+            <div class="permission-title">ローカルストレージ</div>
+            <div class="permission-status status-none">不使用</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> 現在は使用していません</p>
+        <p><strong>詳細:</strong> ユーザー設定や進行状況の保存は行っていません。将来的に機能追加時に使用する可能性があります。</p>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">🍪</span>
+          <div>
+            <div class="permission-title">Cookie</div>
+            <div class="permission-status status-optional">限定的</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> Google Analyticsのみ（Plausible Analyticsは使用しません）</p>
+        <p><strong>詳細:</strong> 分析目的でのみ使用。ユーザーはブラウザ設定で無効化できます。</p>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">📍</span>
+          <div>
+            <div class="permission-title">位置情報</div>
+            <div class="permission-status status-none">不使用</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> 使用しません</p>
+        <p><strong>詳細:</strong> 位置情報の取得や追跡は一切行いません。</p>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">🎤</span>
+          <div>
+            <div class="permission-title">マイク・カメラ</div>
+            <div class="permission-status status-none">不使用</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> 使用しません</p>
+        <p><strong>詳細:</strong> マイクやカメラへのアクセスは要求しません。</p>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">📂</span>
+          <div>
+            <div class="permission-title">ファイルアクセス</div>
+            <div class="permission-status status-none">不使用</div>
+          </div>
+        </div>
+        <p><strong>用途:</strong> 使用しません</p>
+        <p><strong>詳細:</strong> デバイス上のファイルにアクセスすることはありません。</p>
+      </div>
+
+      <h2>📊 データ収集と使用</h2>
+
+      <h3>収集するデータ</h3>
+      <div class="info-box">
+        <h4>🔍 分析データ（匿名）</h4>
+        <ul>
+          <li><strong>Plausible Analytics</strong>: 完全に匿名、Cookie不使用</li>
+          <li><strong>Google Analytics</strong>: 匿名化されたアクセス統計</li>
+          <li><strong>収集内容</strong>: ページビュー、参照元、デバイス種別、大まかな地域</li>
+        </ul>
+      </div>
+
+      <h3>収集しないデータ</h3>
+      <div class="warning-box">
+        <h4>🚫 以下のデータは収集しません</h4>
+        <ul>
+          <li>個人を特定できる情報（名前、メールアドレスなど）</li>
+          <li>正確な位置情報</li>
+          <li>ブラウジング履歴（他サイトでの行動）</li>
+          <li>個人的な設定や好み</li>
+          <li>ファイルやメディアへのアクセス</li>
+        </ul>
+      </div>
+
+      <h2>🔒 セキュリティ対策</h2>
+
+      <div class="security-grid">
+        <div class="security-item">
+          <h4>🔐 HTTPS暗号化</h4>
+          <p>すべての通信を暗号化して保護</p>
+        </div>
+        
+        <div class="security-item">
+          <h4>🛡️ CSP実装</h4>
+          <p>コンテンツセキュリティポリシーで不正スクリプトを防止</p>
+        </div>
+        
+        <div class="security-item">
+          <h4>🚫 XSS対策</h4>
+          <p>クロスサイトスクリプティング攻撃を防御</p>
+        </div>
+        
+        <div class="security-item">
+          <h4>🔒 最小権限の原則</h4>
+          <p>必要最小限の権限のみを使用</p>
+        </div>
+        
+        <div class="security-item">
+          <h4>📝 定期監査</h4>
+          <p>セキュリティの定期的な確認と更新</p>
+        </div>
+        
+        <div class="security-item">
+          <h4>🌐 外部依存の最小化</h4>
+          <p>第三者サービスの使用を最小限に抑制</p>
+        </div>
+      </div>
+
+      <h2>🎛️ ユーザーによる制御</h2>
+
+      <h3>権限の管理方法</h3>
+      <p>ユーザーは以下の方法で権限やデータ収集を制御できます：</p>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">⚙️</span>
+          <div class="permission-title">ブラウザ設定</div>
+        </div>
+        <ul>
+          <li><strong>Cookie設定</strong>: ブラウザでCookieを無効化</li>
+          <li><strong>JavaScript無効化</strong>: 分析スクリプトの実行を停止</li>
+          <li><strong>Do Not Track</strong>: 追跡拒否信号の送信</li>
+          <li><strong>プライベートブラウジング</strong>: シークレットモードの使用</li>
+        </ul>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">🚫</span>
+          <div class="permission-title">広告ブロッカー</div>
+        </div>
+        <ul>
+          <li><strong>uBlock Origin</strong>: 分析スクリプトをブロック</li>
+          <li><strong>Ghostery</strong>: トラッカーの無効化</li>
+          <li><strong>Privacy Badger</strong>: 追跡防止</li>
+        </ul>
+      </div>
+
+      <div class="permission-card">
+        <div class="permission-header">
+          <span class="permission-icon">🔧</span>
+          <div class="permission-title">専用ツール</div>
+        </div>
+        <ul>
+          <li><strong>Google Analytics オプトアウト</strong>: Google Analytics専用の無効化ツール</li>
+          <li><strong>ブラウザ拡張機能</strong>: プライバシー保護拡張</li>
+          <li><strong>VPN/Proxy</strong>: IPアドレスの匿名化</li>
+        </ul>
+      </div>
+
+      <h2>📱 PWA（Progressive Web App）について</h2>
+
+      <div class="info-box">
+        <h4>📲 PWA機能</h4>
+        <p>当サイトはPWAとして動作し、以下の機能を提供します：</p>
+        <ul>
+          <li><strong>ホーム画面追加</strong>: アプリのようにインストール可能</li>
+          <li><strong>オフライン機能</strong>: 一部コンテンツをオフラインで閲覧</li>
+          <li><strong>高速読み込み</strong>: キャッシュによる高速表示</li>
+        </ul>
+        
+        <p><strong>権限について:</strong></p>
+        <ul>
+          <li>PWA機能は完全にオプションです</li>
+          <li>追加の権限を要求しません</li>
+          <li>いつでもアンインストール可能です</li>
+        </ul>
+      </div>
+
+      <h2>🔄 権限の変更について</h2>
+
+      <h3>将来的な権限追加</h3>
+      <p>以下の機能追加時に新たな権限が必要になる可能性があります：</p>
+      <ul>
+        <li><strong>ユーザーアカウント</strong>: ローカルストレージの使用</li>
+        <li><strong>通知機能</strong>: ブラウザ通知の許可</li>
+        <li><strong>データエクスポート</strong>: ファイル保存の許可</li>
+        <li><strong>オフライン機能拡張</strong>: より多くのキャッシュ使用</li>
+      </ul>
+
+      <div class="highlight-box">
+        <h4>📢 透明性の約束</h4>
+        <p>新しい権限が必要になった場合は、以下をお約束します：</p>
+        <ul>
+          <li>事前の明確な通知</li>
+          <li>権限の用途の詳細説明</li>
+          <li>オプトアウト方法の提供</li>
+          <li>最小限の権限のみの要求</li>
+        </ul>
+      </div>
+
+      <h2>❓ よくある質問</h2>
+
+      <h3>Q: なぜ分析ツールを使用するのですか？</h3>
+      <p>A: サイトの改善とユーザー体験の向上のためです。どのコンテンツが有用か、どの機能を改善すべきかを理解するために使用しています。</p>
+
+      <h3>Q: 個人情報は安全ですか？</h3>
+      <p>A: はい。当サイトでは個人を特定できる情報を収集せず、匿名化された統計データのみを使用しています。</p>
+
+      <h3>Q: 分析を完全に無効化できますか？</h3>
+      <p>A: はい。ブラウザ設定、広告ブロッカー、専用のオプトアウトツールで完全に無効化できます。</p>
+
+      <h3>Q: 将来的に権限が追加される場合は？</h3>
+      <p>A: 新しい権限が必要な場合は、事前に明確に通知し、その用途を詳しく説明します。すべてオプトイン形式で実装します。</p>
+
+      <div class="info-box">
+        <h4>🤝 お問い合わせ</h4>
+        <p>権限やプライバシーについてご質問がある場合は、お気軽にお問い合わせください。透明性を保ち、ユーザーの皆様に安心してご利用いただけるよう努めています。</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-links">
+        <a href="index.html">ホーム</a>
+        <a href="privacy-policy.html">プライバシーポリシー</a>
+        <a href="terms-of-service.html">利用規約</a>
+      </div>
+      <p style="color: var(--color-muted); font-size: 0.9rem;">
+        © 2025 GAG料理レシピ完全ガイド. All rights reserved.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

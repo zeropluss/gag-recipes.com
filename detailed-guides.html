@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG料理レシピ詳細ガイド | 全レシピの作り方完全解説</title>
+  <meta name="description" content="Grow a Garden（GAG）の全11料理レシピの詳細な作り方を完全解説。ステップバイステップの調理手順、プロのコツ、材料の入手方法まで網羅。">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --color-success: #4caf50;
+      --color-warning: #ff9800;
+      --color-info: #2196f3;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .header p {
+      color: var(--color-subtext);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .cooking-basics {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 3rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .section-title {
+      color: var(--color-accent);
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .step-list {
+      list-style: none;
+      counter-reset: step-counter;
+    }
+
+    .step-item {
+      counter-increment: step-counter;
+      position: relative;
+      padding: 1rem 0 1rem 4rem;
+      border-left: 2px solid var(--color-border);
+      margin-left: 1.5rem;
+    }
+
+    .step-item::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: -1.5rem;
+      top: 1rem;
+      background: var(--color-accent);
+      color: white;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .step-item:last-child {
+      border-left-color: transparent;
+    }
+
+    .step-title {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .step-description {
+      color: var(--color-subtext);
+    }
+
+    .recipe-guide {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .recipe-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .recipe-icon {
+      font-size: 3rem;
+    }
+
+    .recipe-title {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .recipe-meta {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .meta-badge {
+      background: rgba(255, 107, 157, 0.1);
+      border: 1px solid var(--color-accent);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      color: var(--color-accent);
+    }
+
+    .difficulty-hard { border-color: #ef4444; background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+    .difficulty-medium { border-color: #f59e0b; background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+    .difficulty-easy { border-color: #10b981; background: rgba(16, 185, 129, 0.1); color: #10b981; }
+
+    .ingredients-section {
+      margin-bottom: 2rem;
+    }
+
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .ingredient-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .ingredient-icon {
+      font-size: 1.5rem;
+    }
+
+    .ingredient-details {
+      flex: 1;
+    }
+
+    .ingredient-name {
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .ingredient-quantity {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .instructions-section {
+      margin-bottom: 2rem;
+    }
+
+    .pro-tip {
+      background: rgba(76, 175, 80, 0.1);
+      border-left: 4px solid var(--color-success);
+      padding: 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin: 2rem 0;
+    }
+
+    .tip-content {
+      margin-top: 1rem;
+    }
+
+    .tip-item {
+      margin-bottom: 1rem;
+      padding: 0.75rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      border-left: 3px solid var(--color-accent);
+    }
+
+    .tip-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .nutrition-section, .troubleshooting-section {
+      margin: 2rem 0;
+      padding: 1.5rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .nutrition-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .nutrition-item {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .nutrition-label {
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .nutrition-value {
+      font-size: 1.2rem;
+      color: #ffd700;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .nutrition-desc {
+      font-size: 0.9rem;
+      color: var(--color-subtext);
+    }
+
+    .faq-list {
+      margin-top: 1rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+    }
+
+    .faq-question {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .faq-answer {
+      color: var(--color-subtext);
+      line-height: 1.6;
+    }
+
+    .variant-result {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      font-size: 0.9rem;
+    }
+
+    .nav-divider {
+      height: 1px;
+      background: var(--color-border);
+      margin: 1rem 0;
+    }
+
+    .nav-section {
+      margin: 1rem 0;
+    }
+
+    .nav-section-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: rgba(255, 107, 157, 0.1);
+      border-radius: 6px;
+    }
+
+    .nav-link.difficulty-easy {
+      border-left: 3px solid #4caf50;
+    }
+
+    .nav-link.difficulty-medium {
+      border-left: 3px solid #ff9800;
+    }
+
+    .nav-link.difficulty-hard {
+      border-left: 3px solid #f44336;
+    }
+
+    .tip-title {
+      color: var(--color-success);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .variants-section {
+      margin-top: 2rem;
+    }
+
+    .variant-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .variant-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .variant-ingredients {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .variant-ingredient {
+      background: var(--color-bg);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .navigation {
+      position: fixed;
+      right: 2rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1rem;
+      box-shadow: var(--shadow-card);
+      max-width: 200px;
+    }
+
+    .nav-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-link {
+      display: block;
+      color: var(--color-subtext);
+      text-decoration: none;
+      padding: 0.5rem 0;
+      font-size: 0.85rem;
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--color-accent);
+      border-bottom-color: var(--color-accent);
+    }
+
+    @media (max-width: 1200px) {
+      .navigation {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .recipe-header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .recipe-meta {
+        justify-content: center;
+      }
+
+      .ingredients-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .step-item {
+        padding-left: 3rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← メインページに戻る
+    </a>
+
+    <div class="header">
+      <h1>GAG料理レシピ詳細ガイド</h1>
+      <p>Grow a Gardenの全11料理レシピの詳細な作り方を完全解説。ステップバイステップの調理手順とプロのコツをマスターしよう。</p>
+    </div>
+
+    <!-- Cooking Basics -->
+    <div class="cooking-basics">
+      <h2 class="section-title">🥕 Grow a Gardenでの料理の基本</h2>
+      <p style="margin-bottom: 2rem; color: var(--color-subtext);">
+        Grow a Gardenでの料理はシンプルですが、適切な材料とタイミングが必要です。以下の基本手順をマスターしましょう。
+      </p>
+      
+      <ol class="step-list">
+        <li class="step-item">
+          <div class="step-title">材料を集める</div>
+          <div class="step-description">作りたいレシピに必要な正しい果物や野菜を集めます。庭で育てたり、見つけたりできます。</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">料理エリアに向かう</div>
+          <div class="step-description">ロビーの新しく追加された料理セクションに向かいます。</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">材料を鍋に入れる</div>
+          <div class="step-description">正しいアイテムを持ち、料理鍋まで歩きます。Eキーを押して材料を鍋の中に入れます。左のボードに追加した材料に基づく調理時間が表示されます。</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">料理を開始する</div>
+          <div class="step-description">必要な材料がすべて鍋に入ったら、緑色のCOOKボタンを押します。鍋の上にタイマーが表示されます。完了まで待ちます。</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">料理を回収する</div>
+          <div class="step-description">料理が完了したら、再び鍋に近づいてEキーを押して食べ物を回収します。</div>
+        </li>
+      </ol>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <p>異なる材料の組み合わせは、異なる調理時間で異なる料理を作ります。様々なレシピを実験して新しい料理とその報酬を発見しましょう！</p>
+      </div>
+    </div>
+
+    <!-- Individual Recipe Guides -->
+    <div id="burger" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍔</span>
+        <div>
+          <h2 class="recipe-title">バーガーの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-hard">難しい</span>
+            <span class="meta-badge">10分</span>
+            <span class="meta-badge">プリズマティック利用可能</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🫑</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">ピーマン</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌽</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">トウモロコシ</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">トマト</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">ステップバイステップの作り方</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">庭から必要な作物を集める</div>
+            <div class="step-description">ピーマン、トウモロコシ、トマトを庭から収穫します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">ロビーの料理エリアに向かう</div>
+            <div class="step-description">ゲームロビーの料理セクションに移動します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">各材料を料理鍋に追加</div>
+            <div class="step-description">各材料を持ち、料理鍋まで歩いてEキーを押して一つずつ追加します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">緑色のCOOKボタンをクリック</div>
+            <div class="step-description">料理プロセスを開始します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">10分間の調理プロセスを待つ</div>
+            <div class="step-description">調理が完了するまで待ちます</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">完成したバーガーを回収</div>
+            <div class="step-description">再度Eキーを押して完成したバーガーを回収します</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🎯 効率的な材料収集：</strong>料理を始める前にすべての材料を庭から収集し、インベントリに準備しておきましょう。これにより調理プロセスがスムーズに進みます。
+          </div>
+          <div class="tip-item">
+            <strong>⭐ レア度アップのコツ：</strong>基本レシピでレジェンダリーランクのバーガーが作れます。プリズマティック級を目指すなら、バイオレットコーンとボーンブロッサムを使用してください。
+          </div>
+          <div class="tip-item">
+            <strong>🕐 タイミング管理：</strong>調理時間は10分間です。この間に他の作物の世話や庭園の整理を行うことで時間を有効活用できます。
+          </div>
+          <div class="tip-item">
+            <strong>💰 利益最大化：</strong>レジェンダリーバーガーは高値で売れるため、定期的に作成することで安定した収入源になります。
+          </div>
+          <div class="tip-item">
+            <strong>🎪 Chris P.注文対応：</strong>バーガーはChris P.の人気注文の一つです。注文スケジュールを確認して需要に応えましょう。
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">栄養価と効果</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">エネルギー</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">高カロリーで満腹感が持続</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">ビタミン</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">トマトとピーマンからビタミンC</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">食物繊維</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">トウモロコシから豊富な繊維質</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">人気度</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">Chris P.とプレイヤーに大人気</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="troubleshooting-section">
+        <h3 class="section-title">🔧 よくある問題と解決法</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">❓ 料理鍋に材料が追加できない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>材料を手に持った状態で料理鍋に近づき、Eキーを確実に押してください。インベントリがフルの場合は空きを作ってから再試行してください。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 調理時間が長すぎる</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>バーガーの標準調理時間は10分です。この間にペットの世話や他の作物の管理を行うことで時間を有効活用しましょう。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ レア度が上がらない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>より高いレア度を目指すには、レア材料（バイオレットコーン、ボーンブロッサムなど）を使用してください。材料のレア度が最終製品のレア度に影響します。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 完成品を回収できない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>調理完了後、料理鍋に近づいてEキーを押してください。インベントリに空きがない場合は、まず空きを作ってから回収してください。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">レシピバリエーション</h3>
+        <div class="variant-card">
+          <div class="variant-title">レジェンダリーレシピ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🫑 1x ピーマン</span>
+            <span class="variant-ingredient">🌽 1x トウモロコシ</span>
+            <span class="variant-ingredient">🍅 1x トマト</span>
+          </div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">プリズマティックレシピ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x バイオレットコーン</span>
+            <span class="variant-ingredient">🍅 1x トマト</span>
+            <span class="variant-ingredient">💀 3x ボーンブロッサム</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ice Cream Guide -->
+    <div id="ice-cream" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍦</span>
+        <div>
+          <h2 class="recipe-title">アイスクリームの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">簡単</span>
+            <span class="meta-badge">5分</span>
+            <span class="meta-badge">プリズマティック利用可能</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌽</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">トウモロコシ</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍉</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">スイカ</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">ステップバイステップの作り方</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">庭からトウモロコシと甘い植物を集める</div>
+            <div class="step-description">基本レシピ：1x トウモロコシ + 1x スイカ</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">ロビーの料理エリアに向かう</div>
+            <div class="step-description">ゲームロビーの料理セクションに移動します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">トウモロコシを料理鍋に追加</div>
+            <div class="step-description">トウモロコシを持ってEキーを押します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">選んだ甘い植物を追加</div>
+            <div class="step-description">スイカ、シュガーアップルなどを同じ方法で追加します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">緑色のCOOKボタンを押す</div>
+            <div class="step-description">5分間の高速調理プロセスを開始します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">準備ができたらアイスクリームを回収</div>
+            <div class="step-description">ミシカルアイスクリームが手に入るかもしれません！</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>⚡ 最速レシピ：</strong>アイスクリームは5分という最速の調理時間を誇ります。効率的な収益を求める場合に最適な選択肢です。
+          </div>
+          <div class="tip-item">
+            <strong>🌽 基本の組み合わせ：</strong>トウモロコシ+任意の甘い植物（スイカ、シュガーアップルなど）でアイスクリームが作れます。材料の入手しやすさが魅力です。
+          </div>
+          <div class="tip-item">
+            <strong>🐷 ペットの餌として：</strong>特定のペット（豚など）の餌としても重要です。ペット管理において欠かせないアイテムです。
+          </div>
+          <div class="tip-item">
+            <strong>✨ ミシカル級への道：</strong>トウモロコシ+シュガーアップルの組み合わせでミシカルアイスクリームが作れます。高値での販売が期待できます。
+          </div>
+          <div class="tip-item">
+            <strong>🔄 連続生産のコツ：</strong>短い調理時間を活かして連続生産し、安定した収入源として活用しましょう。
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">栄養価と効果</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">甘味度</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">極上の甘さで満足度最高</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">冷却効果</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">暑い日に最適な清涼感</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">エネルギー</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">適度なカロリーで活力補給</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">ペット適性</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">多くのペットが好む美味しさ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="troubleshooting-section">
+        <h3 class="section-title">🔧 よくある問題と解決法</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">❓ 甘い植物が見つからない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>スイカ、イチゴ、シュガーアップルなどが甘い植物に分類されます。庭園でこれらの作物を育てるか、他のプレイヤーから購入してください。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ レア度を上げたい</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>より高いレア度の甘い植物（シュガーアップル、ムーンマンゴなど）を使用してください。材料のレア度が製品のレア度に直接影響します。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ ペットが食べてくれない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>ペットの種類によって好みが異なります。豚は特にアイスクリームを好みますが、他のペットには別の餌を試してみてください。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 5分で完成しない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>正しい材料の組み合わせ（トウモロコシ+甘い植物）を確認してください。間違った組み合わせでは調理時間が変わる可能性があります。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">レシピバリエーション</h3>
+        <div class="variant-card">
+          <div class="variant-title">基本レシピ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x トウモロコシ</span>
+            <span class="variant-ingredient">🍉 1x スイカ</span>
+          </div>
+          <div class="variant-result">→ 普通のアイスクリーム</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">ミシカルレシピ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x トウモロコシ</span>
+            <span class="variant-ingredient">🍎 1x シュガーアップル</span>
+          </div>
+          <div class="variant-result">→ ミシカルアイスクリーム</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">プレミアムレシピ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x バイオレットコーン</span>
+            <span class="variant-ingredient">🥭 1x ムーンマンゴ</span>
+          </div>
+          <div class="variant-result">→ ディバインアイスクリーム</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sushi Guide -->
+    <div id="sushi" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍣</span>
+        <div>
+          <h2 class="recipe-title">寿司の作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">普通</span>
+            <span class="meta-badge">8分</span>
+            <span class="meta-badge">和風料理</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">米</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🐟</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">魚（任意）</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">ステップバイステップの作り方</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">米を2個収穫する</div>
+            <div class="step-description">庭園から新鮮な米を2個収穫します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">魚系の材料を1個準備</div>
+            <div class="step-description">任意の魚系材料（サーモン、マグロなど）を1個用意します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">料理エリアに移動</div>
+            <div class="step-description">ロビーの料理セクションに向かいます</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">材料を料理鍋に追加</div>
+            <div class="step-description">米2個と魚1個を順番に料理鍋に追加します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">調理を開始</div>
+            <div class="step-description">緑色のCOOKボタンを押して8分間の調理を開始します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">完成した寿司を回収</div>
+            <div class="step-description">調理完了後、美味しい寿司を回収します</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🍚 米の重要性：</strong>寿司には必ず米が2個必要です。米は寿司の基本となる重要な材料です。
+          </div>
+          <div class="tip-item">
+            <strong>🐟 魚の選択：</strong>任意の魚系材料が使用できます。より希少な魚を使用すると高品質な寿司が作れます。
+          </div>
+          <div class="tip-item">
+            <strong>⏰ 適度な調理時間：</strong>8分間の調理時間は中程度で、バランスの良い料理です。
+          </div>
+          <div class="tip-item">
+            <strong>🎌 和風の魅力：</strong>寿司は日本料理の代表格で、プレイヤーに人気の高い料理です。
+          </div>
+          <div class="tip-item">
+            <strong>💰 安定収入：</strong>材料の入手が比較的容易で、安定した収入源として活用できます。
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">栄養価と効果</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">タンパク質</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">魚から良質なタンパク質</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">炭水化物</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">米からエネルギー源</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">ヘルシー度</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">バランスの良い健康食品</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">満足度</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">食べ応えがあり満足感高い</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">レシピバリエーション</h3>
+        <div class="variant-card">
+          <div class="variant-title">基本寿司</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 2x 米</span>
+            <span class="variant-ingredient">🐟 1x 普通の魚</span>
+          </div>
+          <div class="variant-result">→ 普通の寿司</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">高級寿司</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 2x 米</span>
+            <span class="variant-ingredient">🍣 1x 高級魚</span>
+          </div>
+          <div class="variant-result">→ レジェンダリー寿司</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cake Guide -->
+    <div id="cake" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🎂</span>
+        <div>
+          <h2 class="recipe-title">ケーキの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">普通</span>
+            <span class="meta-badge">7分</span>
+            <span class="meta-badge">デザート</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍓</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">甘い果物</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">ステップバイステップの作り方</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">小麦を1個収穫</div>
+            <div class="step-description">ケーキの生地用に新鮮な小麦を収穫します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">甘い果物を2個準備</div>
+            <div class="step-description">イチゴ、ブルーベリーなどの甘い果物を2個用意します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">料理エリアに移動</div>
+            <div class="step-description">ロビーの料理セクションに向かいます</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">材料を料理鍋に追加</div>
+            <div class="step-description">小麦1個と甘い果物2個を料理鍋に追加します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">7分間調理</div>
+            <div class="step-description">COOKボタンを押して7分間の調理プロセスを開始します</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">美味しいケーキを回収</div>
+            <div class="step-description">調理完了後、ふわふわのケーキを回収します</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🌾 小麦の役割：</strong>小麦はケーキの生地を作る基本材料です。必ず1個必要です。
+          </div>
+          <div class="tip-item">
+            <strong>🍓 果物の選択：</strong>イチゴ、ブルーベリー、ラズベリーなど様々な甘い果物が使用可能です。
+          </div>
+          <div class="tip-item">
+            <strong>🎂 デザートの王様：</strong>ケーキは特別な日やお祝いに最適なデザートです。
+          </div>
+          <div class="tip-item">
+            <strong>⭐ 品質向上：</strong>より希少な果物を使用すると、高品質なケーキが作れます。
+          </div>
+          <div class="tip-item">
+            <strong>🎪 人気料理：</strong>Chris P.の注文でも人気が高く、高値で売れる料理です。
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">栄養価と効果</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">甘味度</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">極上の甘さで幸福感アップ</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">エネルギー</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">高カロリーで活力満点</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">ビタミン</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">果物からビタミン補給</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">特別感</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">お祝いに最適な特別料理</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">レシピバリエーション</h3>
+        <div class="variant-card">
+          <div class="variant-title">ベリーケーキ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x 小麦</span>
+            <span class="variant-ingredient">🍓 2x イチゴ</span>
+          </div>
+          <div class="variant-result">→ ストロベリーケーキ</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">プレミアムケーキ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x 小麦</span>
+            <span class="variant-ingredient">🫐 2x レアベリー</span>
+          </div>
+          <div class="variant-result">→ レジェンダリーケーキ</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pizza Guide -->
+    <div id="pizza" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍕</span>
+        <div>
+          <h2 class="recipe-title">ピザの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">簡単</span>
+            <span class="meta-badge">6分</span>
+            <span class="meta-badge">イタリアン</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">トマト</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cooking-steps">
+        <h3 class="section-title">調理手順</h3>
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <div class="step-title">材料の準備</div>
+              <div class="step-description">小麦1個とトマト1個を庭から収穫し、インベントリに準備します。</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <div class="step-title">料理鍋にアクセス</div>
+              <div class="step-description">料理鍋に近づき、Eキーを押して調理インターフェースを開きます。</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <div class="step-title">材料を投入</div>
+              <div class="step-description">小麦を手に持った状態で料理鍋にEキーで投入し、続いてトマトも同様に投入します。</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <div class="step-title">調理開始</div>
+              <div class="step-description">材料が正しく投入されると自動的に調理が開始され、6分間待ちます。</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <div class="step-title">完成・回収</div>
+              <div class="step-description">調理完了後、料理鍋からピザを回収してインベントリに保存します。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🎯 効率的な材料収集：</strong>料理を始める前にすべての材料を庭から収集し、インベントリに準備しておきましょう。これにより調理プロセスがスムーズに進みます。
+          </div>
+          <div class="tip-item">
+            <strong>⏰ タイミング管理：</strong>6分という短い調理時間を活用し、他の作業と並行して進めることで効率を最大化できます。
+          </div>
+          <div class="tip-item">
+            <strong>🍕 材料の品質：</strong>より良い変異を持つ小麦やトマトを使用すると、ピザの価値が向上する可能性があります。
+          </div>
+          <div class="tip-item">
+            <strong>💰 利益最大化：</strong>材料費が安いため、大量生産して利益を最大化しましょう。連続調理がおすすめです。
+          </div>
+          <div class="tip-item">
+            <strong>🔄 連続生産戦略：</strong>複数の料理鍋を使用して、6分間隔で連続してピザを作ることで時間効率を向上させられます。
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">栄養価と効果</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">エネルギー</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">中程度のカロリーで適度な満腹感</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">炭水化物</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">小麦由来の豊富な炭水化物</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">ビタミン</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">トマト由来のビタミンC</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">食べやすさ</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">世界中で愛される親しみやすい味</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="troubleshooting-section">
+        <h3 class="section-title">🔧 よくある問題と解決法</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">❓ 料理鍋に材料が追加できない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>材料を手に持った状態で料理鍋に近づき、Eキーを確実に押してください。インベントリがフルの場合は空きを作ってから再試行してください。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 調理が開始されない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>小麦1個とトマト1個の両方が正しく投入されているか確認してください。材料が不足している場合は調理が開始されません。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 完成したピザが回収できない</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>インベントリに空きがあることを確認し、料理鍋に近づいてEキーを押してください。調理が完全に終了するまで待つことも重要です。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ 材料を間違えて投入してしまった</div>
+            <div class="faq-answer">
+              <strong>解決法：</strong>間違った材料を投入した場合、料理鍋をリセットする必要があります。一度離れて再度アクセスしてみてください。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">レシピバリエーション</h3>
+        <div class="variant-card">
+          <div class="variant-title">基本ピザ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x 小麦</span>
+            <span class="variant-ingredient">🍅 1x トマト</span>
+          </div>
+          <div class="variant-result">→ 普通のピザ</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">プレミアムピザ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x ゴールデン小麦</span>
+            <span class="variant-ingredient">🍅 1x 完熟トマト</span>
+          </div>
+          <div class="variant-result">→ 高品質ピザ（価値+25%）</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">レジェンダリーピザ</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x レインボー小麦</span>
+            <span class="variant-ingredient">🍅 1x ジューシートマト</span>
+          </div>
+          <div class="variant-result">→ レジェンダリーピザ（価値+50%）</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Salad Guide -->
+    <div id="salad" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🥗</span>
+        <div>
+          <h2 class="recipe-title">サラダの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">簡単</span>
+            <span class="meta-badge">4分</span>
+            <span class="meta-badge">ヘルシー</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🥬</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">レタス</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">トマト</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🥗 ヘルシー料理：</strong>低カロリーで栄養価が高く、健康的な料理の代表格です。
+          </div>
+          <div class="tip-item">
+            <strong>⚡ 超高速調理：</strong>わずか4分で完成する最速レシピの一つです。
+          </div>
+          <div class="tip-item">
+            <strong>🌿 新鮮さが重要：</strong>新鮮な野菜を使用することで品質が大きく向上します。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hot Dog Guide -->
+    <div id="hot-dog" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🌭</span>
+        <div>
+          <h2 class="recipe-title">ホットドッグの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">普通</span>
+            <span class="meta-badge">7分</span>
+            <span class="meta-badge">アメリカン</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🥕</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">ニンジン</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🌭 アメリカンクラシック：</strong>アメリカの定番料理で、子供から大人まで人気です。
+          </div>
+          <div class="tip-item">
+            <strong>🥕 ニンジンの活用：</strong>ニンジンを2個使用するため、ニンジン農場の効率化が重要です。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pie Guide -->
+    <div id="pie" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🥧</span>
+        <div>
+          <h2 class="recipe-title">パイの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-hard">難しい</span>
+            <span class="meta-badge">12分</span>
+            <span class="meta-badge">デザート</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍓</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">ベリー系果物</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🥧 高級デザート：</strong>調理時間は長いですが、高い価値を持つ料理です。
+          </div>
+          <div class="tip-item">
+            <strong>🍓 果物の選択：</strong>様々なベリー系果物を使用でき、それぞれ異なる効果があります。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sandwich Guide -->
+    <div id="sandwich" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🥪</span>
+        <div>
+          <h2 class="recipe-title">サンドイッチの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">簡単</span>
+            <span class="meta-badge">5分</span>
+            <span class="meta-badge">軽食</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🥬</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">野菜</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🥪 バランス料理：</strong>炭水化物と野菜のバランスが良い栄養価の高い料理です。
+          </div>
+          <div class="tip-item">
+            <strong>⚡ 効率的調理：</strong>5分という短時間で作れる効率的なレシピです。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Waffle Guide -->
+    <div id="waffle" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🧇</span>
+        <div>
+          <h2 class="recipe-title">ワッフルの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">普通</span>
+            <span class="meta-badge">8分</span>
+            <span class="meta-badge">スイーツ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍯</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">甘味料</div>
+              <div class="ingredient-quantity">1個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🧇 朝食の定番：</strong>甘くて美味しい朝食やおやつに最適な料理です。
+          </div>
+          <div class="tip-item">
+            <strong>🍯 甘味の重要性：</strong>ハチミツや砂糖系の材料で甘味を加えることが重要です。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Donut Guide -->
+    <div id="donut" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍩</span>
+        <div>
+          <h2 class="recipe-title">ドーナツの作り方</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">普通</span>
+            <span class="meta-badge">9分</span>
+            <span class="meta-badge">デザート</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">必要な基本材料</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">小麦</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍯</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">砂糖系材料</div>
+              <div class="ingredient-quantity">2個</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 プロのコツ</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🍩 人気デザート：</strong>甘くて美味しい人気のデザートで、高い価値を持ちます。
+          </div>
+          <div class="tip-item">
+            <strong>🍯 甘味料の大量使用：</strong>砂糖系材料を2個使用するため、甘味料の安定供給が重要です。
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navigation">
+    <div class="nav-title">レシピ一覧</div>
+    <a href="#burger" class="nav-link">🍔 バーガー</a>
+    <a href="#ice-cream" class="nav-link">🍦 アイスクリーム</a>
+    <a href="#sushi" class="nav-link">🍣 寿司</a>
+    <a href="#cake" class="nav-link">🎂 ケーキ</a>
+    <a href="#pizza" class="nav-link">🍕 ピザ</a>
+    <a href="#salad" class="nav-link">🥗 サラダ</a>
+    <a href="#hot-dog" class="nav-link">🌭 ホットドッグ</a>
+    <a href="#pie" class="nav-link">🥧 パイ</a>
+    <a href="#sandwich" class="nav-link">🥪 サンドイッチ</a>
+    <a href="#waffle" class="nav-link">🧇 ワッフル</a>
+    <a href="#donut" class="nav-link">🍩 ドーナツ</a>
+    
+    <div class="nav-divider"></div>
+    <div class="nav-section">
+      <div class="nav-section-title">🎯 難易度別</div>
+      <a href="#pizza" class="nav-link difficulty-easy">🟢 簡単 (6分)</a>
+      <a href="#ice-cream" class="nav-link difficulty-easy">🟢 最速 (5分)</a>
+      <a href="#sushi" class="nav-link difficulty-medium">🟡 普通 (8分)</a>
+      <a href="#burger" class="nav-link difficulty-hard">🔴 難しい (10分)</a>
+    </div>
+    
+    <div class="nav-divider"></div>
+    <div class="nav-section">
+      <div class="nav-section-title">📊 カテゴリ別</div>
+      <a href="#burger" class="nav-link">🍽️ メイン料理</a>
+      <a href="#ice-cream" class="nav-link">🍨 デザート</a>
+      <a href="#sushi" class="nav-link">🍱 和風料理</a>
+      <a href="#pizza" class="nav-link">🇮🇹 イタリアン</a>
+    </div>
+  </nav>
+
+  <script>
+    // Smooth scrolling for navigation
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Active navigation highlighting
+    function updateActiveNav() {
+      const sections = document.querySelectorAll('.recipe-guide');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (window.pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav);
+    window.addEventListener('load', updateActiveNav);
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">プライバシーポリシー</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">利用規約</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">権限について</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">ホーム</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG料理レシピ完全ガイド. All rights reserved. | 🔒 プライバシー保護
+    </p>
+  </footer>
+</body>
+</html>

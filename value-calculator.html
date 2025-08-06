@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG価値計算機 | Grow a Garden 2025 完全価値リスト</title>
+  <meta name="description" content="Grow a Garden（GAG）の完全価値リスト2025年版。作物価格、ペット価値、装備アイテム、卵の孵化確率まで177+アイテムを毎日更新。">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23d4a574' stroke='%238b6f47' stroke-width='1.5'/><circle cx='12' cy='12' r='1.5' fill='%238b4513'/><circle cx='20' cy='10' r='1.2' fill='%238b4513'/><circle cx='11' cy='20' r='1' fill='%238b4513'/><circle cx='22' cy='20' r='1.2' fill='%238b4513'/><circle cx='16' cy='14' r='1' fill='%238b4513'/><circle cx='14' cy='18' r='0.8' fill='%238b4513'/><circle cx='19' cy='16' r='0.8' fill='%238b4513'/><text x='16' y='20' font-family='Arial' font-size='8' font-weight='bold' fill='%238b4513' text-anchor='middle'>G</text></svg>" type="image/svg+xml">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Rarity Colors */
+      --color-common: #6b7280;
+      --color-uncommon: #10b981;
+      --color-rare: #3b82f6;
+      --color-legendary: #f59e0b;
+      --color-mythical: #ec4899;
+      --color-divine: #8b5cf6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .header p {
+      color: var(--color-subtext);
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+
+    .stat-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      color: var(--color-text);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-description {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+
+    .category-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+      border-color: var(--color-accent);
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .category-icon {
+      font-size: 2rem;
+    }
+
+    .category-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .category-description {
+      color: var(--color-subtext);
+      margin-bottom: 1.5rem;
+    }
+
+    .category-button {
+      background: var(--color-accent);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 0.75rem 1.5rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      width: 100%;
+    }
+
+    .category-button:hover {
+      background: #ff4d8a;
+      transform: translateY(-2px);
+    }
+
+    .top-items-section {
+      margin: 4rem 0;
+    }
+
+    .section-title {
+      color: var(--color-accent);
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .item-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .item-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 25px rgba(255, 107, 157, 0.15);
+    }
+
+    .item-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .item-icon {
+      font-size: 2rem;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      background: rgba(255, 107, 157, 0.1);
+    }
+
+    .item-info {
+      flex: 1;
+    }
+
+    .item-name {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.25rem;
+    }
+
+    .item-rarity {
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .rarity-divine { background: rgba(139, 92, 246, 0.2); color: var(--color-divine); }
+    .rarity-mythical { background: rgba(236, 72, 153, 0.2); color: var(--color-mythical); }
+    .rarity-legendary { background: rgba(245, 158, 11, 0.2); color: var(--color-legendary); }
+    .rarity-rare { background: rgba(59, 130, 246, 0.2); color: var(--color-rare); }
+    .rarity-uncommon { background: rgba(16, 185, 129, 0.2); color: var(--color-uncommon); }
+    .rarity-common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+
+    .item-details {
+      margin-top: 1rem;
+    }
+
+    .item-detail {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .detail-label {
+      color: var(--color-subtext);
+    }
+
+    .detail-value {
+      color: var(--color-text);
+      font-weight: 500;
+    }
+
+    .price-value {
+      color: var(--color-accent);
+      font-weight: 600;
+    }
+
+    .update-info {
+      background: rgba(255, 107, 157, 0.1);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 2rem 0;
+      text-align: center;
+      border: 1px solid var(--color-accent);
+    }
+
+    .update-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+
+      .categories-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .items-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← メインページに戻る
+    </a>
+
+    <div class="header">
+      <h1>Grow A Garden 価値リスト 2025</h1>
+      <p>完全なペット価値、作物価格、交易ガイド</p>
+      <p>RobloxのGrow a Gardenの正確なペット価値、作物価格、変異ガイド、装備アイテムを入手しましょう。</p>
+      
+      <div class="update-info">
+        <div class="update-title">📅 毎日更新中</div>
+        <div>177+アイテムの最新情報をお届け！</div>
+      </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-number">71</span>
+        <div class="stat-label">作物価値</div>
+        <div class="stat-description">売値、種子コスト、変異情報</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">70</span>
+        <div class="stat-label">ペット価値</div>
+        <div class="stat-description">ニンジン価値と取引価値</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">11</span>
+        <div class="stat-label">卵価値</div>
+        <div class="stat-description">コストと孵化確率</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">25</span>
+        <div class="stat-label">装備アイテム</div>
+        <div class="stat-description">ツールと装備品</div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="categories-grid">
+      <div class="category-card" onclick="showCropValues()">
+        <div class="category-header">
+          <span class="category-icon">🌱</span>
+          <div class="category-title">作物価値と価格</div>
+        </div>
+        <div class="category-description">71種類の作物の売値、種子コスト、変異情報</div>
+        <button class="category-button">全作物を見る</button>
+      </div>
+
+      <div class="category-card" onclick="showPetValues()">
+        <div class="category-header">
+          <span class="category-icon">🐾</span>
+          <div class="category-title">ペット価値と取引</div>
+        </div>
+        <div class="category-description">70匹のペットのニンジン価値と取引価値</div>
+        <button class="category-button">全ペットを見る</button>
+      </div>
+
+      <div class="category-card" onclick="showGearItems()">
+        <div class="category-header">
+          <span class="category-icon">⚙️</span>
+          <div class="category-title">装備アイテムとツール</div>
+        </div>
+        <div class="category-description">25種類の装備アイテム、ツール、装備品</div>
+        <button class="category-button">全装備を見る</button>
+      </div>
+
+      <div class="category-card" onclick="showEggValues()">
+        <div class="category-header">
+          <span class="category-icon">🥚</span>
+          <div class="category-title">卵価値と孵化</div>
+        </div>
+        <div class="category-description">11種類の卵のコストと孵化確率</div>
+        <button class="category-button">全卵を見る</button>
+      </div>
+    </div>
+
+    <!-- Top Crop Values -->
+    <div class="top-items-section" id="crop-section">
+      <h2 class="section-title">🌱 トップ作物価値と価格</h2>
+      <div class="items-grid" id="crop-grid">
+        <!-- Crops will be loaded here -->
+      </div>
+    </div>
+
+    <!-- Top Pet Values -->
+    <div class="top-items-section" id="pet-section">
+      <h2 class="section-title">🐾 トップペット価値と特性</h2>
+      <div class="items-grid" id="pet-grid">
+        <!-- Pets will be loaded here -->
+      </div>
+    </div>
+
+    <!-- Top Gear Items -->
+    <div class="top-items-section" id="gear-section">
+      <h2 class="section-title">⚙️ トップ装備とツール</h2>
+      <div class="items-grid" id="gear-grid">
+        <!-- Gear will be loaded here -->
+      </div>
+    </div>
+
+    <!-- Top Egg Values -->
+    <div class="top-items-section" id="egg-section">
+      <h2 class="section-title">🥚 トップ卵価値と孵化</h2>
+      <div class="items-grid" id="egg-grid">
+        <!-- Eggs will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // GAG Value Data
+    const GAGValueData = {
+      crops: [
+        {
+          name: "ひまわり",
+          rarity: "divine",
+          category: "花の種パック",
+          minValue: 144000,
+          shecklePrice: "N/A",
+          robuxPrice: 199,
+          icon: "🌻"
+        },
+        {
+          name: "ベンドブー",
+          rarity: "mythical", 
+          category: "クラフター種パック",
+          minValue: 138988,
+          shecklePrice: "N/A",
+          robuxPrice: 199,
+          icon: "🎋"
+        },
+        {
+          name: "キャンディブロッサム",
+          rarity: "divine",
+          category: "イースターイベント2025",
+          minValue: 90250,
+          shecklePrice: 10000000,
+          robuxPrice: 1299,
+          icon: "🌸"
+        },
+        {
+          name: "ハニーサックル",
+          rarity: "mythical",
+          category: "ビジーベアのクラフトステーション",
+          minValue: 90250,
+          shecklePrice: "N/A",
+          robuxPrice: "N/A",
+          icon: "🍯"
+        },
+        {
+          name: "ドラゴンペッパー",
+          rarity: "divine",
+          category: "クラフター種パック", 
+          minValue: 80000,
+          shecklePrice: "N/A",
+          robuxPrice: 199,
+          icon: "🌶️"
+        }
+      ],
+      pets: [
+        {
+          name: "トンボ",
+          rarity: "divine",
+          tier: "ディバイン",
+          obtainable: true,
+          icon: "🦋"
+        },
+        {
+          name: "女王蜂（ペット）",
+          rarity: "divine", 
+          tier: "ディバイン",
+          obtainable: true,
+          icon: "👑"
+        },
+        {
+          name: "ディスコ蜂",
+          rarity: "divine",
+          tier: "ディバイン", 
+          obtainable: true,
+          icon: "🕺"
+        },
+        {
+          name: "アライグマ",
+          rarity: "divine",
+          tier: "ディバイン",
+          obtainable: true,
+          icon: "🦝"
+        },
+        {
+          name: "夜のフクロウ",
+          rarity: "divine",
+          tier: "ディバイン",
+          obtainable: true,
+          icon: "🦉"
+        }
+      ],
+      gear: [
+        {
+          name: "マスタースプリンクラー",
+          rarity: "divine",
+          description: "効果範囲内で作物の成長速度、変異確率、収穫量を大幅に向上させます。",
+          shecklePrice: 10000000,
+          robuxPrice: 199,
+          obtainable: true,
+          icon: "💧"
+        },
+        {
+          name: "クリーニングスプレー",
+          rarity: "divine",
+          description: "選択した作物からすべての変異を除去します。",
+          shecklePrice: 15000000,
+          robuxPrice: 139,
+          obtainable: true,
+          icon: "🧽"
+        },
+        {
+          name: "お気に入りツール",
+          rarity: "divine",
+          description: "指定した作物を保護し、誤って収穫することを防ぎます。",
+          shecklePrice: 20000000,
+          robuxPrice: 119,
+          obtainable: true,
+          icon: "⭐"
+        },
+        {
+          name: "収穫ツール",
+          rarity: "divine",
+          description: "特定の植物から全ての果実を瞬時に収集できます。",
+          shecklePrice: 30000000,
+          robuxPrice: 149,
+          obtainable: true,
+          icon: "🔨"
+        },
+        {
+          name: "友情ポット",
+          rarity: "divine",
+          description: "他のプレイヤーと共有するためのコスメティックポットアイテム。",
+          shecklePrice: 15000000,
+          robuxPrice: 39,
+          obtainable: true,
+          icon: "🏺"
+        }
+      ],
+      eggs: [
+        {
+          name: "コモンエッグ",
+          robuxPrice: 19,
+          shecklePrice: 50000,
+          hatchTime: "10分",
+          probabilities: {
+            "ウサギ": 33.33,
+            "犬": 33.33,
+            "ゴールデンラブ": 33.33
+          },
+          icon: "🥚"
+        },
+        {
+          name: "アンコモンエッグ",
+          robuxPrice: 39,
+          shecklePrice: 150000,
+          hatchTime: "20分",
+          probabilities: {
+            "黒ウサギ": 25,
+            "猫": 25,
+            "鶏": 25,
+            "鹿": 25
+          },
+          icon: "🥚"
+        },
+        {
+          name: "レアエッグ",
+          robuxPrice: 89,
+          shecklePrice: 600000,
+          hatchTime: "2時間",
+          probabilities: {
+            "猿": 8.33,
+            "オレンジタビー": 33.33,
+            "豚": 16.67,
+            "雄鶏": 16.67,
+            "斑点鹿": 25
+          },
+          icon: "🥚"
+        },
+        {
+          name: "レジェンダリーエッグ",
+          robuxPrice: 129,
+          shecklePrice: 3000000,
+          hatchTime: "4時間",
+          probabilities: {
+            "牛": 42.55,
+            "ホッキョクグマ": 2.13,
+            "ラッコ": 10.64,
+            "銀の猿": 42.55,
+            "カメ": 2.13
+          },
+          icon: "🥚"
+        },
+        {
+          name: "ミシカルエッグ",
+          robuxPrice: 119,
+          shecklePrice: 8000000,
+          hatchTime: "5時間7分",
+          probabilities: {
+            "茶色ネズミ": 26.79,
+            "灰色ネズミ": 35.71,
+            "赤キツネ": 1.79,
+            "赤い巨大アリ": 8.93,
+            "リス": 26.79
+          },
+          icon: "🥚"
+        }
+      ]
+    };
+
+    // Render functions
+    function renderCrops() {
+      const grid = document.getElementById('crop-grid');
+      grid.innerHTML = GAGValueData.crops.map(crop => `
+        <div class="item-card">
+          <div class="item-header">
+            <div class="item-icon">${crop.icon}</div>
+            <div class="item-info">
+              <div class="item-name">${crop.name}</div>
+              <span class="item-rarity rarity-${crop.rarity}">${crop.rarity.charAt(0).toUpperCase() + crop.rarity.slice(1)}</span>
+            </div>
+          </div>
+          <div class="item-details">
+            <div class="item-detail">
+              <span class="detail-label">カテゴリー:</span>
+              <span class="detail-value">${crop.category}</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">最低価値:</span>
+              <span class="detail-value price-value">${crop.minValue.toLocaleString()}¢</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">シェクル価格:</span>
+              <span class="detail-value">${crop.shecklePrice === 'N/A' ? 'N/A¢' : crop.shecklePrice.toLocaleString() + '¢'}</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">Robux価格:</span>
+              <span class="detail-value">${crop.robuxPrice === 'N/A' ? 'N/A R$' : crop.robuxPrice + ' R$'}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderPets() {
+      const grid = document.getElementById('pet-grid');
+      grid.innerHTML = GAGValueData.pets.map(pet => `
+        <div class="item-card">
+          <div class="item-header">
+            <div class="item-icon">${pet.icon}</div>
+            <div class="item-info">
+              <div class="item-name">${pet.name}</div>
+              <span class="item-rarity rarity-${pet.rarity}">${pet.rarity.charAt(0).toUpperCase() + pet.rarity.slice(1)}</span>
+            </div>
+          </div>
+          <div class="item-details">
+            <div class="item-detail">
+              <span class="detail-label">ティア:</span>
+              <span class="detail-value">${pet.tier}</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">入手可能:</span>
+              <span class="detail-value">${pet.obtainable ? 'はい' : 'いいえ'}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderGear() {
+      const grid = document.getElementById('gear-grid');
+      grid.innerHTML = GAGValueData.gear.map(gear => `
+        <div class="item-card">
+          <div class="item-header">
+            <div class="item-icon">${gear.icon}</div>
+            <div class="item-info">
+              <div class="item-name">${gear.name}</div>
+              <span class="item-rarity rarity-${gear.rarity}">${gear.rarity.charAt(0).toUpperCase() + gear.rarity.slice(1)}</span>
+            </div>
+          </div>
+          <div class="item-details">
+            <div class="item-detail" style="margin-bottom: 1rem;">
+              <span class="detail-label">説明:</span>
+            </div>
+            <p style="color: var(--color-subtext); font-size: 0.9rem; margin-bottom: 1rem;">${gear.description}</p>
+            <div class="item-detail">
+              <span class="detail-label">シェクル価格:</span>
+              <span class="detail-value price-value">${gear.shecklePrice.toLocaleString()}¢</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">Robux価格:</span>
+              <span class="detail-value">${gear.robuxPrice} R$</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">入手可能:</span>
+              <span class="detail-value">${gear.obtainable ? 'はい' : 'いいえ'}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderEggs() {
+      const grid = document.getElementById('egg-grid');
+      grid.innerHTML = GAGValueData.eggs.map(egg => `
+        <div class="item-card">
+          <div class="item-header">
+            <div class="item-icon">${egg.icon}</div>
+            <div class="item-info">
+              <div class="item-name">${egg.name}</div>
+            </div>
+          </div>
+          <div class="item-details">
+            <div class="item-detail">
+              <span class="detail-label">Robux価格:</span>
+              <span class="detail-value">${egg.robuxPrice} R$</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">シェクル価格:</span>
+              <span class="detail-value price-value">${egg.shecklePrice.toLocaleString()}¢</span>
+            </div>
+            <div class="item-detail">
+              <span class="detail-label">孵化時間:</span>
+              <span class="detail-value">${egg.hatchTime}</span>
+            </div>
+            <div class="item-detail" style="margin-top: 1rem;">
+              <span class="detail-label">孵化確率:</span>
+            </div>
+            ${Object.entries(egg.probabilities).map(([pet, prob]) => `
+              <div class="item-detail" style="font-size: 0.8rem; margin-left: 1rem;">
+                <span class="detail-label">${pet}:</span>
+                <span class="detail-value">${prob}%</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Category functions
+    function showCropValues() {
+      document.getElementById('crop-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showPetValues() {
+      document.getElementById('pet-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showGearItems() {
+      document.getElementById('gear-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showEggValues() {
+      document.getElementById('egg-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Initialize page
+    document.addEventListener('DOMContentLoaded', function() {
+      renderCrops();
+      renderPets();
+      renderGear();
+      renderEggs();
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">プライバシーポリシー</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">利用規約</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">権限について</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">ホーム</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG料理レシピ完全ガイド. All rights reserved. | 🔒 プライバシー保護
+    </p>
+  </footer>
+</body>
+</html>
