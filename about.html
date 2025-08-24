@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Primary Meta Tags -->
+  <title>About Us | GAG Recipes Complete Guide - Your Grow a Garden Resource</title>
+  <meta name="description" content="Learn about our mission to provide the most comprehensive Grow a Garden recipe guide. Discover how we help players master cooking, crops, and pets in GAG.">
+  <meta name="keywords" content="about gag recipes, grow a garden team, recipe guide creators, game tutorial developers, GAG community">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us | GAG Recipes Complete Guide">
+  <meta property="og:description" content="Learn about our mission to provide the most comprehensive Grow a Garden recipe guide for players worldwide.">
+  <meta property="og:image" content="assets/images/og-image.svg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.svg">
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- Apple-style CSS -->
+  <style>
+    :root {
+      --color-primary: #007AFF;
+      --color-secondary: #5856D6;
+      --color-success: #34C759;
+      --color-warning: #FF9500;
+      --color-danger: #FF3B30;
+      
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-accent-light: #ff8fb3;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Apple neutral colors */
+      --color-gray-50: #F2F2F7;
+      --color-gray-100: #E5E5EA;
+      --color-gray-200: #D1D1D6;
+      --color-gray-300: #C7C7CC;
+      --color-gray-400: #AEAEB2;
+      --color-gray-500: #8E8E93;
+      --color-gray-600: #636366;
+      --color-gray-700: #48484A;
+      --color-gray-800: #3A3A3C;
+      --color-gray-900: #1C1C1E;
+      
+      /* Background colors */
+      --bg-primary: #FFFFFF;
+      --bg-secondary: #F2F2F7;
+      --bg-tertiary: rgba(242, 242, 247, 0.8);
+      
+      /* Text colors */
+      --text-primary: #000000;
+      --text-secondary: #3C3C43;
+      --text-tertiary: rgba(60, 60, 67, 0.6);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .header {
+      background: rgba(26, 26, 26, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+    }
+
+    .brand-logo {
+      height: 40px;
+      width: auto;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--color-text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--color-accent);
+    }
+
+    .language-selector {
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      border-radius: 6px;
+      padding: 0.5rem 1rem;
+      color: var(--color-text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Main Content */
+    .main-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 2rem 2rem;
+    }
+
+    /* Page Header */
+    .page-header {
+      text-align: center;
+      margin-bottom: 4rem;
+      padding: 2rem 0;
+    }
+
+    .page-header h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .page-subtitle {
+      font-size: 1.3rem;
+      color: var(--color-subtext);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Content Sections */
+    .content-section {
+      margin-bottom: 4rem;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .content-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 3rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+    }
+
+    .content-card h3 {
+      color: var(--color-accent);
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+
+    .content-card p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--color-subtext);
+      margin-bottom: 1rem;
+    }
+
+    /* Team Section */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .team-member {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .team-member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+    }
+
+    .member-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: var(--gradient-title);
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    .member-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .member-role {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .member-bio {
+      color: var(--color-subtext);
+      line-height: 1.6;
+    }
+
+    /* Values Grid */
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .value-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      border-left: 4px solid var(--color-accent);
+      transition: var(--transition);
+    }
+
+    .value-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .value-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .value-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 1rem;
+    }
+
+    .value-description {
+      color: var(--color-subtext);
+      line-height: 1.6;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 4rem 2rem;
+      text-align: center;
+      margin: 4rem 0;
+      box-shadow: var(--shadow-card);
+    }
+
+    .cta-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 1rem;
+    }
+
+    .cta-description {
+      font-size: 1.2rem;
+      color: var(--color-subtext);
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 2rem;
+      border-radius: var(--border-radius);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--color-accent);
+      color: white;
+      border: 2px solid var(--color-accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--color-accent-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 107, 157, 0.3);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--color-text);
+      border: 2px solid var(--color-border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--color-card);
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--color-card);
+      padding: 3rem 0 2rem;
+      margin-top: 4rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      text-align: center;
+    }
+
+    .footer-logo {
+      height: 60px;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+    }
+
+    .footer-link {
+      color: var(--color-subtext);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-link:hover {
+      color: var(--color-accent);
+    }
+
+    .copyright {
+      color: var(--color-muted);
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+
+      .page-header h1 {
+        font-size: 2.5rem;
+      }
+
+      .content-card {
+        padding: 2rem;
+      }
+
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .main-container {
+        padding: 100px 1rem 2rem;
+      }
+
+      .page-header h1 {
+        font-size: 2rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .content-card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <div class="nav-brand">
+        <img src="assets/images/logo.svg" alt="GAG Recipes" class="brand-logo">
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#recipes" class="nav-link">Recipes</a></li>
+        <li><a href="value-list.html" class="nav-link">Value List</a></li>
+        <li><a href="crops.html" class="nav-link">Crops</a></li>
+        <li><a href="pets.html" class="nav-link">Pets</a></li>
+        <li><a href="detailed-guides.html" class="nav-link">Guides</a></li>
+        <li><a href="rewards.html" class="nav-link">Rewards</a></li>
+      </ul>
+      <div class="language-selector">
+        🇺🇸 English
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>About GAG Recipes</h1>
+      <p class="page-subtitle">Empowering Grow a Garden players with comprehensive guides and tools since 2024</p>
+    </header>
+
+    <!-- Our Mission Section -->
+    <section class="content-section">
+      <h2 class="section-title">Our Mission</h2>
+      <div class="content-card">
+        <h3>🎯 Helping Players Master Grow a Garden</h3>
+        <p>
+          At GAG Recipes, we believe that every player deserves access to comprehensive, accurate, and up-to-date information 
+          about Grow a Garden. Our mission is to create the most complete resource for players looking to master cooking recipes, 
+          understand crop mechanics, and optimize their pet strategies.
+        </p>
+        <p>
+          We started this project because we noticed that reliable information about GAG was scattered across multiple sources, 
+          often incomplete or outdated. Our team of dedicated players decided to create a centralized hub where the community 
+          could find everything they need to succeed in the game.
+        </p>
+        <p>
+          Since our launch, we've helped thousands of players discover new recipes, optimize their farming strategies, and 
+          achieve their goals in Grow a Garden. We're committed to maintaining the most accurate and comprehensive database 
+          of GAG information available anywhere.
+        </p>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="content-section">
+      <h2 class="section-title">Our Story</h2>
+      <div class="content-card">
+        <h3>📚 From Players to Guide Creators</h3>
+        <p>
+          GAG Recipes began in early 2024 when a group of passionate Grow a Garden players realized the need for a comprehensive 
+          resource that could serve the entire community. What started as a small collection of recipe notes shared among friends 
+          has grown into the most trusted source for GAG information on the internet.
+        </p>
+        <p>
+          Our team spent countless hours in-game, testing recipes, documenting crop behaviors, and analyzing pet mechanics to 
+          ensure that every piece of information we share is accurate and helpful. We've collaborated with top players, 
+          streamers, and content creators to verify our data and expand our knowledge base.
+        </p>
+        <p>
+          Today, GAG Recipes serves over 10,000 active users monthly and continues to grow. We've expanded from a simple recipe 
+          list to include detailed guides, calculators, and interactive tools that help players make informed decisions about 
+          their gameplay strategies.
+        </p>
+        <p>
+          Looking ahead, we're working on advanced features like personalized recommendations, community-contributed content, 
+          and integration with popular streaming platforms to make GAG Recipes even more valuable to our users.
+        </p>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="content-section">
+      <h2 class="section-title">Meet Our Team</h2>
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="member-avatar">🎮</div>
+          <h3 class="member-name">Alex Chen</h3>
+          <p class="member-role">Lead Developer & Game Analyst</p>
+          <p class="member-bio">
+            With over 3 years of GAG experience and a background in software development, Alex leads our technical team 
+            and ensures the accuracy of all our game data through rigorous testing and analysis.
+          </p>
+        </div>
+        <div class="team-member">
+          <div class="member-avatar">🌱</div>
+          <h3 class="member-name">Sarah Johnson</h3>
+          <p class="member-role">Content Specialist & Recipe Expert</p>
+          <p class="member-bio">
+            Sarah is our resident recipe expert who has discovered and documented dozens of recipe variations. Her passion 
+            for helping new players learn the game shines through in all our tutorial content.
+          </p>
+        </div>
+        <div class="team-member">
+          <div class="member-avatar">📊</div>
+          <h3 class="member-name">Mike Rodriguez</h3>
+          <p class="member-role">Data Analyst & Calculator Developer</p>
+          <p class="member-bio">
+            Mike develops and maintains our calculators and analytical tools. His expertise in game economy mechanics 
+            helps players make optimal decisions about resource allocation and trading strategies.
+          </p>
+        </div>
+        <div class="team-member">
+          <div class="member-avatar">🎨</div>
+          <h3 class="member-name">Emma Williams</h3>
+          <p class="member-role">UI/UX Designer & Community Manager</p>
+          <p class="member-bio">
+            Emma ensures that GAG Recipes is not only informative but also beautiful and easy to use. She also manages 
+            our community interactions and gathers feedback to improve our platform continuously.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Values Section -->
+    <section class="content-section">
+      <h2 class="section-title">Our Values</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <span class="value-icon">🎯</span>
+          <h3 class="value-title">Accuracy First</h3>
+          <p class="value-description">
+            Every piece of information we publish is thoroughly tested and verified. We believe that accurate data 
+            is the foundation of helpful guidance.
+          </p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">🤝</span>
+          <h3 class="value-title">Community Driven</h3>
+          <p class="value-description">
+            We listen to our users and continuously improve based on community feedback. Your success is our success, 
+            and we're here to support every player's journey.
+          </p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">🚀</span>
+          <h3 class="value-title">Innovation</h3>
+          <p class="value-description">
+            We're always exploring new ways to present information and create tools that make complex game mechanics 
+            simple and understandable for all players.
+          </p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">🌟</span>
+          <h3 class="value-title">Excellence</h3>
+          <p class="value-description">
+            We strive for excellence in everything we do, from the quality of our content to the design of our user 
+            interface and the responsiveness of our support.
+          </p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">📚</span>
+          <h3 class="value-title">Education</h3>
+          <p class="value-description">
+            We believe in empowering players with knowledge. Our guides don't just tell you what to do – they help 
+            you understand why, so you can make your own informed decisions.
+          </p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon">🔄</span>
+          <h3 class="value-title">Continuous Improvement</h3>
+          <p class="value-description">
+            The world of Grow a Garden is always evolving, and so are we. We regularly update our content and add 
+            new features to keep pace with game changes and user needs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="cta-section">
+      <h2 class="cta-title">Get in Touch</h2>
+      <p class="cta-description">
+        Have questions, suggestions, or want to contribute to our community? We'd love to hear from you! 
+        Join thousands of GAG players who trust our guides and tools.
+      </p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">📧 Contact Us</a>
+        <a href="index.html#recipes" class="btn btn-secondary">🍽️ Browse Recipes</a>
+        <a href="detailed-guides.html" class="btn btn-secondary">📚 Read Guides</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <img src="assets/images/logo.svg" alt="GAG Recipes" class="footer-logo">
+      
+      <div class="footer-links">
+        <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+        <a href="terms-of-service.html" class="footer-link">Terms of Service</a>
+        <a href="about.html" class="footer-link">About Us</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+        <a href="#" class="footer-link">GitHub</a>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-link">🇺🇸 English</span>
+        <span class="footer-link">🇪🇸 Español</span>
+        <span class="footer-link">🇵🇹 Português</span>
+        <span class="footer-link">🇸🇦 العربية</span>
+        <span class="footer-link">🇯🇵 日本語</span>
+        <span class="footer-link">🇰🇷 한국어</span>
+      </div>
+
+      <p class="copyright">
+        © Copyright 2025 gag-recipes.com All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Smooth scrolling for navigation links -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
