@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Primary Meta Tags -->
-  <title>利用規約 | GAG料理レシピ完全ガイド</title>
-  <meta name="description" content="GAG料理レシピ完全ガイドの利用規約。サービスの使用条件、禁止事項、免責事項について詳しく説明します。">
-  <meta name="keywords" content="利用規約, サービス条件, 使用条件, 免責事項, GAG料理レシピ">
+  <title>Terms of Service | GAG Recipes Complete Guide</title>
+  <meta name="description" content="Terms of Service for GAG Recipes. Learn about our service conditions, prohibited activities, disclaimers, and user responsibilities.">
+  <meta name="keywords" content="terms of service, service conditions, user agreement, disclaimers, GAG recipes, website terms">
   
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -55,14 +55,14 @@
     }
 
     body {
-      font-family: 'Noto Sans JP', 'Inter', sans-serif;
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
       background: var(--color-bg);
       color: var(--color-text);
       line-height: 1.6;
     }
 
     .container {
-      max-width: 800px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 2rem;
     }
@@ -101,106 +101,113 @@
       margin-bottom: 2rem;
     }
 
-    .content {
+    .toc {
       background: var(--color-card);
-      padding: 2rem;
       border-radius: var(--border-radius);
-      box-shadow: var(--shadow-card);
-      margin-bottom: 2rem;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      border: 1px solid var(--color-border);
+    }
+
+    .toc h2 {
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .toc-list {
+      list-style: none;
+    }
+
+    .toc-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .toc-list a {
+      color: var(--color-subtext);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .toc-list a:hover {
+      color: var(--color-accent);
+    }
+
+    .section {
+      margin-bottom: 3rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2.5rem;
+      border: 1px solid var(--color-border);
     }
 
     h2 {
       color: var(--color-accent);
-      font-size: 1.5rem;
-      margin: 2rem 0 1rem 0;
-      padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--color-accent);
-    }
-
-    h2:first-child {
-      margin-top: 0;
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
     }
 
     h3 {
       color: var(--color-text);
-      font-size: 1.2rem;
-      margin: 1.5rem 0 0.75rem 0;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      margin-top: 2rem;
+      font-weight: 600;
     }
 
     p {
-      margin-bottom: 1rem;
       color: var(--color-subtext);
+      margin-bottom: 1rem;
+      line-height: 1.7;
     }
 
     ul, ol {
-      margin: 1rem 0 1rem 2rem;
       color: var(--color-subtext);
+      margin-left: 2rem;
+      margin-bottom: 1rem;
     }
 
     li {
       margin-bottom: 0.5rem;
     }
 
-    .highlight-box {
-      background: rgba(76, 175, 80, 0.1);
-      border-left: 4px solid var(--color-success);
-      padding: 1rem;
-      margin: 1rem 0;
-      border-radius: 0 8px 8px 0;
+    strong {
+      color: var(--color-text);
     }
 
-    .warning-box {
-      background: rgba(255, 152, 0, 0.1);
-      border-left: 4px solid var(--color-warning);
-      padding: 1rem;
-      margin: 1rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .danger-box {
-      background: rgba(244, 67, 54, 0.1);
-      border-left: 4px solid var(--color-danger);
-      padding: 1rem;
-      margin: 1rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .info-box {
-      background: rgba(78, 205, 196, 0.1);
-      border: 1px solid rgba(78, 205, 196, 0.3);
-      padding: 1.5rem;
-      border-radius: var(--border-radius);
-      margin: 2rem 0;
-    }
-
-    .info-box h3 {
-      color: #4ecdc4;
-      margin-top: 0;
-    }
-
-    .footer {
-      text-align: center;
-      padding: 2rem 0;
-      border-top: 1px solid var(--color-border);
-      margin-top: 3rem;
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      margin-bottom: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
+    a {
       color: var(--color-accent);
       text-decoration: none;
-      transition: var(--transition);
     }
 
-    .footer-links a:hover {
-      color: var(--color-text);
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight {
+      background: rgba(255, 107, 157, 0.1);
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 3px solid var(--color-accent);
+      margin: 1rem 0;
+    }
+
+    .warning {
+      background: rgba(255, 152, 0, 0.1);
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 3px solid var(--color-warning);
+      margin: 1rem 0;
+    }
+
+    .contact-info {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      text-align: center;
+      border: 2px solid var(--color-accent);
+      margin-top: 3rem;
     }
 
     @media (max-width: 768px) {
@@ -212,13 +219,8 @@
         font-size: 2rem;
       }
 
-      .content {
+      .section {
         padding: 1.5rem;
-      }
-
-      .footer-links {
-        flex-direction: column;
-        gap: 1rem;
       }
     }
   </style>
@@ -226,201 +228,429 @@
 
 <body>
   <div class="container">
-    <a href="index.html" class="back-link">
-      ← ホームに戻る
-    </a>
-
     <div class="header">
-      <h1>📋 利用規約</h1>
-      <div class="last-updated">最終更新日: 2025年1月16日</div>
+      <a href="index.html" class="back-link">
+        ← Back to Home
+      </a>
+      
+      <h1>Terms of Service</h1>
+      <p class="last-updated">Last updated: January 15, 2025</p>
     </div>
 
-    <div class="content">
-      <div class="highlight-box">
-        <p><strong>🤝 ようこそ:</strong> GAG料理レシピ完全ガイドをご利用いただき、ありがとうございます。本サービスをご利用になる前に、以下の利用規約をお読みください。本サービスを利用することで、これらの条件に同意したものとみなされます。</p>
-      </div>
-
-      <h2>🎯 サービスの概要</h2>
-      
-      <h3>提供サービス</h3>
-      <p>当サイトは以下のサービスを無料で提供しています：</p>
-      <ul>
-        <li><strong>料理レシピガイド</strong>: Grow a Gardenの全11種類の料理レシピ情報</li>
-        <li><strong>作物データベース</strong>: 71種類の作物の詳細情報と栽培ガイド</li>
-        <li><strong>ペット情報</strong>: 70種類のペットの特性とティア情報</li>
-        <li><strong>価値計算ツール</strong>: アイテムの価値と価格比較機能</li>
-        <li><strong>攻略ガイド</strong>: ゲームプレイの最適化戦略</li>
+    <!-- Table of Contents -->
+    <div class="toc">
+      <h2>📋 Table of Contents</h2>
+      <ul class="toc-list">
+        <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+        <li><a href="#description">2. Description of Service</a></li>
+        <li><a href="#user-accounts">3. User Accounts and Registration</a></li>
+        <li><a href="#acceptable-use">4. Acceptable Use Policy</a></li>
+        <li><a href="#intellectual-property">5. Intellectual Property Rights</a></li>
+        <li><a href="#user-content">6. User-Generated Content</a></li>
+        <li><a href="#privacy">7. Privacy and Data Protection</a></li>
+        <li><a href="#disclaimers">8. Disclaimers and Warranties</a></li>
+        <li><a href="#limitation-liability">9. Limitation of Liability</a></li>
+        <li><a href="#indemnification">10. Indemnification</a></li>
+        <li><a href="#termination">11. Termination</a></li>
+        <li><a href="#governing-law">12. Governing Law</a></li>
+        <li><a href="#modifications">13. Modifications to Terms</a></li>
+        <li><a href="#contact">14. Contact Information</a></li>
       </ul>
-
-      <h3>サービスの性質</h3>
-      <p>本サービスは情報提供を目的としたウェブサイトであり、以下の特徴があります：</p>
-      <ul>
-        <li>非営利目的での運営</li>
-        <li>Grow a Gardenゲームのファンサイト</li>
-        <li>公式サイトではありません</li>
-        <li>教育・情報共有を主目的とする</li>
-      </ul>
-
-      <h2>✅ 利用許可事項</h2>
-      
-      <p>以下の行為は許可されています：</p>
-      <ul>
-        <li><strong>個人利用</strong>: 個人的な目的での情報閲覧と利用</li>
-        <li><strong>学習目的</strong>: ゲーム攻略のための情報活用</li>
-        <li><strong>リンク共有</strong>: 当サイトへのリンクの共有</li>
-        <li><strong>スクリーンショット</strong>: 個人使用目的での画面キャプチャ</li>
-        <li><strong>情報引用</strong>: 適切な出典明記での情報引用</li>
-      </ul>
-
-      <div class="highlight-box">
-        <h4>✨ 推奨される利用方法</h4>
-        <ul>
-          <li>ゲームプレイの参考資料として活用</li>
-          <li>友人との情報共有</li>
-          <li>コミュニティでの議論の参考</li>
-          <li>学習目的での研究</li>
-        </ul>
-      </div>
-
-      <h2>🚫 禁止事項</h2>
-      
-      <div class="danger-box">
-        <h4>⛔ 以下の行為は厳格に禁止されています</h4>
-        <ul>
-          <li><strong>商用利用</strong>: 営利目的での情報の使用や再配布</li>
-          <li><strong>コンテンツ盗用</strong>: 当サイトのコンテンツの無断複製や転載</li>
-          <li><strong>システム攻撃</strong>: サイトへの不正アクセスや攻撃行為</li>
-          <li><strong>スパム行為</strong>: 自動化ツールによる大量アクセス</li>
-          <li><strong>偽装行為</strong>: 当サイトの運営者や公式と偽る行為</li>
-          <li><strong>法的違反</strong>: 法律に違反する目的での利用</li>
-        </ul>
-      </div>
-
-      <h3>具体的な禁止行為</h3>
-      <ol>
-        <li><strong>データスクレイピング</strong>: 自動化ツールによる大量データ取得</li>
-        <li><strong>リバースエンジニアリング</strong>: サイト構造の解析や複製</li>
-        <li><strong>不正アクセス</strong>: 許可されていないエリアへのアクセス</li>
-        <li><strong>妨害行為</strong>: サイトの正常な運営を妨げる行為</li>
-        <li><strong>虚偽情報の拡散</strong>: 間違った情報の意図的な拡散</li>
-      </ol>
-
-      <h2>📝 知的財産権</h2>
-      
-      <h3>当サイトのコンテンツ</h3>
-      <p>当サイトで提供されるオリジナルコンテンツの著作権は当サイトに帰属します：</p>
-      <ul>
-        <li>サイトデザインとレイアウト</li>
-        <li>オリジナルの攻略ガイド文章</li>
-        <li>データベースの構成と整理</li>
-        <li>独自の分析や解説</li>
-      </ul>
-
-      <h3>第三者の権利</h3>
-      <p>以下については、それぞれの権利者に著作権が帰属します：</p>
-      <ul>
-        <li><strong>Grow a Garden</strong>: ゲーム名、キャラクター、アイテム名等</li>
-        <li><strong>使用フォント</strong>: Google Fonts（各フォントのライセンスに準拠）</li>
-        <li><strong>外部リンク先</strong>: 各サイトの利用規約に準拠</li>
-      </ul>
-
-      <div class="warning-box">
-        <h4>⚠️ フェアユース（公正利用）について</h4>
-        <p>当サイトは、ゲーム情報の教育・情報提供目的での利用であり、以下の観点からフェアユースに該当すると考えています：</p>
-        <ul>
-          <li>非営利的な教育目的</li>
-          <li>ゲーム体験の向上を目的</li>
-          <li>原作の市場価値を損なわない</li>
-          <li>必要最小限の情報利用</li>
-        </ul>
-      </div>
-
-      <h2>🔒 免責事項</h2>
-      
-      <h3>情報の正確性について</h3>
-      <p>当サイトでは情報の正確性を保つよう努めていますが、以下について保証いたしません：</p>
-      <ul>
-        <li>掲載情報の完全性や正確性</li>
-        <li>ゲームアップデートによる情報の変更</li>
-        <li>第三者サイトの情報の正確性</li>
-        <li>利用結果についての保証</li>
-      </ul>
-
-      <h3>損害の免責</h3>
-      <p>以下について、当サイトは責任を負いません：</p>
-      <ul>
-        <li>当サイト利用による直接的・間接的な損害</li>
-        <li>情報の不正確性による損失</li>
-        <li>サービス中断による不便</li>
-        <li>第三者サイトでの問題</li>
-      </ul>
-
-      <div class="warning-box">
-        <h4>🎮 ゲーム利用について</h4>
-        <p>Grow a Gardenの利用については、ゲームの公式利用規約に従ってください。当サイトの情報利用によるゲーム内での問題について、当サイトは責任を負いません。</p>
-      </div>
-
-      <h2>🔄 サービスの変更・中止</h2>
-      
-      <p>当サイトは、以下の権利を留保します：</p>
-      <ul>
-        <li><strong>サービス内容の変更</strong>: 予告なしでの機能追加・削除</li>
-        <li><strong>一時的な停止</strong>: メンテナンスや技術的問題による停止</li>
-        <li><strong>サービス終了</strong>: 運営継続が困難な場合の終了</li>
-        <li><strong>アクセス制限</strong>: 不適切な利用者への制限</li>
-      </ul>
-
-      <h2>🌐 適用法と管轄</h2>
-      
-      <p>本利用規約は日本法に準拠し、以下が適用されます：</p>
-      <ul>
-        <li><strong>準拠法</strong>: 日本国法</li>
-        <li><strong>言語</strong>: 日本語版を正式版とする</li>
-        <li><strong>紛争解決</strong>: 誠実協議による解決を優先</li>
-        <li><strong>管轄裁判所</strong>: 日本の裁判所</li>
-      </ul>
-
-      <h2>📞 お問い合わせ・報告</h2>
-      
-      <h3>以下の場合はご連絡ください</h3>
-      <ul>
-        <li>利用規約違反の発見</li>
-        <li>著作権に関する問題</li>
-        <li>技術的な問題の報告</li>
-        <li>サービス改善の提案</li>
-      </ul>
-
-      <div class="info-box">
-        <h3>🤝 建設的な協力のお願い</h3>
-        <p>当サイトは、Grow a Gardenコミュニティの発展を目指しています。問題がある場合は、まず建設的な対話による解決を目指します。皆様のご理解とご協力をお願いいたします。</p>
-      </div>
-
-      <h2>🔄 規約の変更</h2>
-      
-      <p>本利用規約は必要に応じて変更される場合があります：</p>
-      <ul>
-        <li><strong>変更通知</strong>: 重要な変更はサイト上で通知</li>
-        <li><strong>継続利用</strong>: 変更後の利用は新規約への同意とみなす</li>
-        <li><strong>有効日</strong>: 変更は通知日から効力を発する</li>
-        <li><strong>確認推奨</strong>: 定期的な規約確認を推奨</li>
-      </ul>
-
-      <div class="highlight-box">
-        <h4>✨ 最後に</h4>
-        <p>GAG料理レシピ完全ガイドは、Grow a Gardenを愛するプレイヤーの皆様により良い体験を提供することを目的としています。本利用規約は、すべてのユーザーが安心してサービスを利用できる環境を維持するためのものです。ご理解とご協力をお願いいたします。</p>
-      </div>
     </div>
 
-    <div class="footer">
-      <div class="footer-links">
-        <a href="index.html">ホーム</a>
-        <a href="privacy-policy.html">プライバシーポリシー</a>
-        <a href="permissions.html">権限について</a>
+    <!-- Section 1: Acceptance of Terms -->
+    <div id="acceptance" class="section">
+      <h2>✅ 1. Acceptance of Terms</h2>
+      <p>
+        Welcome to GAG Recipes ("we," "our," or "us"). These Terms of Service ("Terms") govern your use of 
+        our website located at <strong>gag-recipes.com</strong> ("Service") operated by GAG Recipes.
+      </p>
+      <p>
+        By accessing or using our Service, you agree to be bound by these Terms. If you disagree with any 
+        part of these Terms, then you may not access the Service.
+      </p>
+      <div class="highlight">
+        <strong>Important:</strong> These Terms constitute a legally binding agreement between you and GAG Recipes. 
+        Please read them carefully before using our Service.
       </div>
-      <p style="color: var(--color-muted); font-size: 0.9rem;">
-        © 2025 GAG料理レシピ完全ガイド. All rights reserved.
+      <p>
+        Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. 
+        These Terms apply to all visitors, users, and others who access or use the Service.
       </p>
     </div>
+
+    <!-- Section 2: Description of Service -->
+    <div id="description" class="section">
+      <h2>🎮 2. Description of Service</h2>
+      <p>
+        GAG Recipes provides information, guides, and tools related to the game "Grow a Garden" including:
+      </p>
+      <ul>
+        <li><strong>Recipe Guides:</strong> Comprehensive cooking recipes and ingredient information</li>
+        <li><strong>Crop Database:</strong> Detailed information about all available crops and their properties</li>
+        <li><strong>Pet Information:</strong> Complete pet guides and statistics</li>
+        <li><strong>Value Calculators:</strong> Tools to help players optimize their gameplay strategies</li>
+        <li><strong>Community Resources:</strong> Tips, tricks, and community-contributed content</li>
+      </ul>
+      
+      <h3>2.1 Service Availability</h3>
+      <p>
+        We strive to keep our Service available 24/7, but we cannot guarantee uninterrupted access. 
+        We reserve the right to modify, suspend, or discontinue any part of the Service at any time without notice.
+      </p>
+
+      <h3>2.2 Third-Party Content</h3>
+      <p>
+        Our Service may contain references to third-party websites, products, or services. We do not endorse 
+        or assume responsibility for any third-party content, websites, or services.
+      </p>
+    </div>
+
+    <!-- Section 3: User Accounts -->
+    <div id="user-accounts" class="section">
+      <h2>👤 3. User Accounts and Registration</h2>
+      
+      <h3>3.1 Account Creation</h3>
+      <p>
+        While most of our content is available without registration, some features may require you to create 
+        an account. When creating an account, you must provide accurate and complete information.
+      </p>
+
+      <h3>3.2 Account Security</h3>
+      <p>You are responsible for:</p>
+      <ul>
+        <li>Maintaining the confidentiality of your account credentials</li>
+        <li>All activities that occur under your account</li>
+        <li>Notifying us immediately of any unauthorized use of your account</li>
+        <li>Ensuring your contact information remains current and accurate</li>
+      </ul>
+
+      <h3>3.3 Account Termination</h3>
+      <p>
+        We reserve the right to suspend or terminate accounts that violate these Terms or engage in 
+        activities that we deem harmful to our Service or other users.
+      </p>
+    </div>
+
+    <!-- Section 4: Acceptable Use Policy -->
+    <div id="acceptable-use" class="section">
+      <h2>⚖️ 4. Acceptable Use Policy</h2>
+      <p>You agree to use our Service only for lawful purposes and in accordance with these Terms. You agree not to:</p>
+      
+      <h3>4.1 Prohibited Activities</h3>
+      <ul>
+        <li><strong>Illegal Activities:</strong> Use the Service for any unlawful purpose or activity</li>
+        <li><strong>Harassment:</strong> Harass, abuse, or harm other users or third parties</li>
+        <li><strong>Spam:</strong> Send unsolicited messages, advertisements, or bulk communications</li>
+        <li><strong>Malicious Code:</strong> Upload or distribute viruses, malware, or other harmful code</li>
+        <li><strong>Data Scraping:</strong> Systematically extract data using automated means without permission</li>
+        <li><strong>Impersonation:</strong> Impersonate any person or entity or misrepresent your affiliation</li>
+        <li><strong>Interference:</strong> Interfere with or disrupt the Service or servers</li>
+      </ul>
+
+      <h3>4.2 Content Standards</h3>
+      <p>Any content you submit must be:</p>
+      <ul>
+        <li>Accurate and not misleading</li>
+        <li>Respectful and appropriate for all audiences</li>
+        <li>Free from offensive, defamatory, or discriminatory language</li>
+        <li>Compliant with applicable laws and regulations</li>
+        <li>Respectful of others' intellectual property rights</li>
+      </ul>
+    </div>
+
+    <!-- Section 5: Intellectual Property -->
+    <div id="intellectual-property" class="section">
+      <h2>⚖️ 5. Intellectual Property Rights</h2>
+      
+      <h3>5.1 Our Content</h3>
+      <p>
+        The Service and its original content, features, and functionality are and will remain the exclusive 
+        property of GAG Recipes and its licensors. The Service is protected by copyright, trademark, and 
+        other laws.
+      </p>
+
+      <h3>5.2 Game Content Disclaimer</h3>
+      <p>
+        GAG Recipes is an unofficial fan site for the game "Grow a Garden." We are not affiliated with, 
+        endorsed by, or connected to the game's developers or publishers. All game-related content, 
+        trademarks, and copyrights belong to their respective owners.
+      </p>
+
+      <h3>5.3 Fair Use</h3>
+      <p>
+        We believe our use of game-related content falls under fair use for educational and informational 
+        purposes. If you believe your intellectual property rights have been violated, please contact us 
+        immediately.
+      </p>
+
+      <h3>5.4 User License</h3>
+      <p>
+        We grant you a limited, non-exclusive, non-transferable license to access and use the Service 
+        for personal, non-commercial purposes in accordance with these Terms.
+      </p>
+    </div>
+
+    <!-- Section 6: User Content -->
+    <div id="user-content" class="section">
+      <h2>📝 6. User-Generated Content</h2>
+      
+      <h3>6.1 Content Ownership</h3>
+      <p>
+        You retain ownership of any content you submit to our Service. However, by submitting content, 
+        you grant us a worldwide, non-exclusive, royalty-free license to use, display, and distribute 
+        your content in connection with the Service.
+      </p>
+
+      <h3>6.2 Content Responsibility</h3>
+      <p>You are solely responsible for:</p>
+      <ul>
+        <li>The accuracy and legality of your submitted content</li>
+        <li>Ensuring you have the right to submit the content</li>
+        <li>Any consequences arising from your content</li>
+        <li>Compliance with applicable laws and these Terms</li>
+      </ul>
+
+      <h3>6.3 Content Moderation</h3>
+      <p>
+        We reserve the right to review, modify, or remove any user-generated content at our discretion, 
+        especially content that violates these Terms or our community standards.
+      </p>
+    </div>
+
+    <!-- Section 7: Privacy -->
+    <div id="privacy" class="section">
+      <h2>🔒 7. Privacy and Data Protection</h2>
+      <p>
+        Your privacy is important to us. Our Privacy Policy explains how we collect, use, and protect 
+        your information when you use our Service.
+      </p>
+      <p>
+        By using our Service, you also agree to our Privacy Policy, which is incorporated into these 
+        Terms by reference. Please review our 
+        <a href="privacy-policy.html">Privacy Policy</a> 
+        to understand our practices.
+      </p>
+
+      <h3>7.1 Data Collection</h3>
+      <p>We may collect and process personal data as described in our Privacy Policy, including:</p>
+      <ul>
+        <li>Information you provide directly (contact forms, account registration)</li>
+        <li>Automatically collected information (usage data, cookies)</li>
+        <li>Information from third-party services (analytics, advertising)</li>
+      </ul>
+
+      <h3>7.2 Data Rights</h3>
+      <p>
+        Depending on your location, you may have certain rights regarding your personal data, including 
+        the right to access, correct, delete, or port your data. Contact us to exercise these rights.
+      </p>
+    </div>
+
+    <!-- Section 8: Disclaimers -->
+    <div id="disclaimers" class="section">
+      <h2>⚠️ 8. Disclaimers and Warranties</h2>
+      
+      <div class="warning">
+        <strong>Important Disclaimer:</strong> The information provided on this Service is for educational 
+        and entertainment purposes only. We make no warranties about the completeness, reliability, or 
+        accuracy of this information.
+      </div>
+
+      <h3>8.1 Service Disclaimer</h3>
+      <p>
+        The Service is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, 
+        either express or implied, including but not limited to:
+      </p>
+      <ul>
+        <li>Warranties of merchantability, fitness for a particular purpose</li>
+        <li>Non-infringement or course of performance</li>
+        <li>That the Service will be uninterrupted, secure, or error-free</li>
+        <li>That any defects will be corrected</li>
+      </ul>
+
+      <h3>8.2 Content Accuracy</h3>
+      <p>
+        While we strive to provide accurate and up-to-date information about the game "Grow a Garden," 
+        game content may change frequently. We cannot guarantee that all information is current or accurate.
+      </p>
+
+      <h3>8.3 Third-Party Services</h3>
+      <p>
+        Our Service may integrate with third-party services (analytics, advertising, etc.). We are not 
+        responsible for the availability, accuracy, or reliability of these third-party services.
+      </p>
+    </div>
+
+    <!-- Section 9: Limitation of Liability -->
+    <div id="limitation-liability" class="section">
+      <h2>🛡️ 9. Limitation of Liability</h2>
+      <p>
+        To the fullest extent permitted by applicable law, GAG Recipes and its affiliates, directors, 
+        employees, and agents shall not be liable for any indirect, incidental, special, consequential, 
+        or punitive damages, including but not limited to:
+      </p>
+      <ul>
+        <li>Loss of profits, data, use, goodwill, or other intangible losses</li>
+        <li>Damages resulting from your access to or use of the Service</li>
+        <li>Damages resulting from any conduct of third parties</li>
+        <li>Damages resulting from unauthorized access to our servers</li>
+      </ul>
+
+      <h3>9.1 Maximum Liability</h3>
+      <p>
+        In no event shall our total liability to you for all damages exceed the amount you have paid 
+        to us in the 12 months preceding the incident giving rise to liability, or $100, whichever is greater.
+      </p>
+
+      <h3>9.2 Jurisdictional Limitations</h3>
+      <p>
+        Some jurisdictions do not allow the exclusion or limitation of certain damages. In such jurisdictions, 
+        our liability will be limited to the maximum extent permitted by law.
+      </p>
+    </div>
+
+    <!-- Section 10: Indemnification -->
+    <div id="indemnification" class="section">
+      <h2>🛡️ 10. Indemnification</h2>
+      <p>
+        You agree to defend, indemnify, and hold harmless GAG Recipes and its affiliates, directors, 
+        officers, employees, and agents from and against any claims, damages, obligations, losses, 
+        liabilities, costs, or debt, and expenses (including attorney's fees) arising from:
+      </p>
+      <ul>
+        <li>Your use of the Service or violation of these Terms</li>
+        <li>Your violation of any third party's rights, including intellectual property rights</li>
+        <li>Any content you submit to the Service</li>
+        <li>Your violation of applicable laws or regulations</li>
+      </ul>
+    </div>
+
+    <!-- Section 11: Termination -->
+    <div id="termination" class="section">
+      <h2>🔚 11. Termination</h2>
+      
+      <h3>11.1 Termination by You</h3>
+      <p>
+        You may stop using our Service at any time. If you have an account, you may delete it by 
+        contacting us or using account settings (if available).
+      </p>
+
+      <h3>11.2 Termination by Us</h3>
+      <p>
+        We may terminate or suspend your account and access to the Service immediately, without prior 
+        notice or liability, for any reason, including if you breach these Terms.
+      </p>
+
+      <h3>11.3 Effect of Termination</h3>
+      <p>
+        Upon termination, your right to use the Service will cease immediately. All provisions of these 
+        Terms which should survive termination shall survive, including but not limited to ownership 
+        provisions, warranty disclaimers, indemnity, and limitations of liability.
+      </p>
+    </div>
+
+    <!-- Section 12: Governing Law -->
+    <div id="governing-law" class="section">
+      <h2>⚖️ 12. Governing Law and Jurisdiction</h2>
+      <p>
+        These Terms shall be interpreted and governed by the laws of the jurisdiction in which GAG Recipes 
+        operates, without regard to conflict of law provisions.
+      </p>
+      <p>
+        Any disputes arising from these Terms or your use of the Service shall be subject to the exclusive 
+        jurisdiction of the courts in that jurisdiction.
+      </p>
+
+      <h3>12.1 Dispute Resolution</h3>
+      <p>
+        We encourage you to contact us first to resolve any disputes informally. Most concerns can be 
+        resolved quickly and amicably through direct communication.
+      </p>
+    </div>
+
+    <!-- Section 13: Modifications -->
+    <div id="modifications" class="section">
+      <h2>🔄 13. Modifications to Terms</h2>
+      <p>
+        We reserve the right to modify these Terms at any time. We will notify users of any material 
+        changes by posting the new Terms on this page and updating the "Last Updated" date.
+      </p>
+      <p>
+        Your continued use of the Service after any modifications to the Terms constitutes your acceptance 
+        of the new Terms. If you do not agree to the modified Terms, you should discontinue your use of the Service.
+      </p>
+
+      <h3>13.1 Notification of Changes</h3>
+      <p>For significant changes, we may also:</p>
+      <ul>
+        <li>Send email notifications to registered users</li>
+        <li>Display prominent notices on our website</li>
+        <li>Provide a reasonable notice period before changes take effect</li>
+      </ul>
+    </div>
+
+    <!-- Section 14: Contact Information -->
+    <div id="contact" class="section">
+      <h2>📧 14. Contact Information</h2>
+      <p>
+        If you have any questions about these Terms of Service, please contact us:
+      </p>
+      
+      <div class="contact-info">
+        <h3>GAG Recipes Team</h3>
+        <p><strong>Email:</strong> legal@gag-recipes.com</p>
+        <p><strong>General Support:</strong> support@gag-recipes.com</p>
+        <p><strong>Website:</strong> <a href="https://gag-recipes.com">gag-recipes.com</a></p>
+        <p><strong>Contact Form:</strong> <a href="contact.html">Contact Us Page</a></p>
+        
+        <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border);">
+          <p style="font-size: 0.9rem; color: var(--color-muted);">
+            We aim to respond to all legal and terms-related inquiries within 5-7 business days. 
+            For urgent matters, please indicate "URGENT" in your subject line.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Acknowledgment -->
+    <div class="section">
+      <h2>✋ Acknowledgment</h2>
+      <p>
+        By using our Service, you acknowledge that you have read these Terms of Service and agree to be 
+        bound by them. If you do not agree to these Terms, please do not use our Service.
+      </p>
+      <p>
+        These Terms, together with our Privacy Policy and any other policies referenced herein, constitute 
+        the complete agreement between you and GAG Recipes regarding your use of the Service.
+      </p>
+    </div>
+
+    <!-- Footer Navigation -->
+    <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--color-border);">
+      <a href="index.html" class="back-link">← Return to Home Page</a>
+      <div style="margin-top: 1rem;">
+        <a href="privacy-policy.html" style="color: var(--color-accent); margin: 0 1rem;">Privacy Policy</a>
+        <a href="contact.html" style="color: var(--color-accent); margin: 0 1rem;">Contact Us</a>
+        <a href="about.html" style="color: var(--color-accent); margin: 0 1rem;">About Us</a>
+      </div>
+    </div>
   </div>
+
+  <!-- Smooth scrolling for anchor links -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
 </body>
 </html>
