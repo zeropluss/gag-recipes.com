@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index, follow">
   
   <!-- Primary Meta Tags -->
-  <title>GAG料理レシピ完全ガイド | Grow a Garden 日本語版 - 全11レシピと攻略法</title>
-  <meta name="description" content="Grow a Garden（GAG）の全11料理レシピを日本語で完全網羅。バーガー、寿司、ケーキなど全レシピの材料、作り方、報酬を詳しく解説。Chris P.の注文情報も完備。">
-  <meta name="keywords" content="GAG料理レシピ, Grow a Garden, 日本語攻略, 料理ガイド, レシピ一覧, 材料計算, 報酬, バーガーレシピ, 寿司レシピ, ケーキレシピ">
+  <title>Complete GAG Recipes Guide | Grow a Garden - All 11 Recipes & Strategy Tips</title>
+  <meta name="description" content="Complete guide to all 11 cooking recipes in Grow a Garden (GAG). Detailed ingredient lists, cooking methods, and rewards for Burgers, Sushi, Cake, and more. Chris P. order information included.">
+  <meta name="keywords" content="GAG cooking recipes, Grow a Garden, recipe guide, cooking tutorial, ingredient calculator, rewards, burger recipe, sushi recipe, cake recipe, game guide">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="GAG料理レシピ完全ガイド | Grow a Garden 日本語版">
-  <meta property="og:description" content="Grow a Garden（GAG）の全11料理レシピを日本語で完全網羅。全レシピの材料、作り方、報酬を詳しく解説。">
+  <meta property="og:title" content="Complete GAG Recipes Guide | Grow a Garden">
+  <meta property="og:description" content="Complete guide to all 11 cooking recipes in Grow a Garden (GAG). Detailed ingredient lists, cooking methods, and rewards for all recipes.">
   <meta property="og:image" content="assets/images/og-image.svg">
   
   <!-- Favicon -->
@@ -505,16 +505,16 @@
         <img src="assets/images/logo.svg" alt="GAG Recipes" class="brand-logo">
       </div>
       <ul class="nav-menu">
-        <li><a href="#home" class="nav-link">ホーム</a></li>
-        <li><a href="#recipes" class="nav-link">料理レシピ</a></li>
-        <li><a href="value-list.html" class="nav-link">価値リスト</a></li>
-        <li><a href="crops.html" class="nav-link">作物</a></li>
-        <li><a href="pets.html" class="nav-link">ペット</a></li>
-        <li><a href="detailed-guides.html" class="nav-link">詳細ガイド</a></li>
-        <li><a href="rewards.html" class="nav-link">報酬一覧</a></li>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#recipes" class="nav-link">Recipes</a></li>
+        <li><a href="value-list.html" class="nav-link">Value List</a></li>
+        <li><a href="crops.html" class="nav-link">Crops</a></li>
+        <li><a href="pets.html" class="nav-link">Pets</a></li>
+        <li><a href="detailed-guides.html" class="nav-link">Guides</a></li>
+        <li><a href="rewards.html" class="nav-link">Rewards</a></li>
       </ul>
       <div class="language-selector">
-        🇯🇵 日本語
+        🇺🇸 English
       </div>
     </nav>
   </header>
@@ -523,37 +523,58 @@
   <main class="main-container">
     <!-- Hero Section -->
     <section id="home" class="hero">
-      <h1>Grow a Garden<br>Grow a Garden Calculator</h1>
-      <p>全料理レシピと材料、報酬を日本語で完全網羅したGrow a Gardenの完全ガイド</p>
+      <h1>Grow a Garden<br>Complete Recipes Guide</h1>
+      <p>Complete guide covering all cooking recipes, ingredients, and rewards for Grow a Garden</p>
+      
+      <!-- CTA Buttons -->
+      <div class="cta-section" style="margin: 2rem 0;">
+        <div class="cta-buttons" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <button class="filter-btn" style="background: var(--color-accent); border-color: var(--color-accent);">
+            🍽️ View All Recipes
+          </button>
+          <button class="filter-btn" onclick="document.getElementById('tips').scrollIntoView({behavior: 'smooth'})">
+            💡 Pro Tips
+          </button>
+          <button class="filter-btn" onclick="window.open('value-list.html', '_blank')">
+            💰 Value Calculator
+          </button>
+          <button class="filter-btn" onclick="window.open('crops.html', '_blank')">
+            🌱 Browse Crops
+          </button>
+          <button class="filter-btn" onclick="window.open('pets.html', '_blank')">
+            🐾 Pet Guide
+          </button>
+        </div>
+      </div>
       
       <div class="stats">
         <div class="stat">
           <span class="stat-number">11</span>
-          <span class="stat-label">総レシピ数</span>
+          <span class="stat-label">Total Recipes</span>
         </div>
         <div class="stat">
           <span class="stat-number">30+</span>
-          <span class="stat-label">材料種類</span>
+          <span class="stat-label">Ingredient Types</span>
         </div>
         <div class="stat">
           <span class="stat-number">6</span>
-          <span class="stat-label">レア度レベル</span>
+          <span class="stat-label">Rarity Levels</span>
         </div>
       </div>
     </section>
 
     <!-- Recipe List -->
     <section id="recipes" class="recipe-section">
-      <h2 class="section-title">全料理レシピ一覧</h2>
+      <h2 class="section-title">All Cooking Recipes</h2>
       
       <div class="filter-container">
-        <button class="filter-btn active" data-filter="all">全レシピ</button>
-        <button class="filter-btn" data-filter="easy">簡単 (< 5分)</button>
-        <button class="filter-btn" data-filter="medium">普通 (5-7分)</button>
-        <button class="filter-btn" data-filter="hard">難しい (> 7分)</button>
+        <button class="filter-btn active" data-filter="all">All Recipes</button>
+        <button class="filter-btn" data-filter="easy">Easy (< 5min)</button>
+        <button class="filter-btn" data-filter="medium">Medium (5-7min)</button>
+        <button class="filter-btn" data-filter="hard">Hard (> 7min)</button>
       </div>
 
-      <div class="recipe-count">11レシピを表示中</div>
+      <div class="recipe-count">Showing 11 recipes</div>
 
       <div class="recipe-grid" id="recipe-grid">
         <!-- Recipes will be dynamically loaded here -->
@@ -562,53 +583,53 @@
 
     <!-- Chris P Orders -->
     <section class="chris-orders">
-      <h2 class="chris-title">🐷 Chris P.の毎日の注文</h2>
+      <h2 class="chris-title">🐷 Chris P.'s Daily Orders</h2>
       <p style="text-align: center; color: var(--color-subtext); margin-bottom: 2rem;">
-        Chris P.に適切な料理を与えて、より良い報酬を獲得しましょう！
+        Feed Chris P. the right dishes to earn better rewards!
       </p>
       
       <div class="order-current">
-        <h3>現在 - 12:00 PM</h3>
+        <h3>Current - 12:00 PM</h3>
         <div style="font-size: 3rem; margin: 1rem 0;">🍕</div>
-        <h4>ピザ</h4>
-        <p style="color: var(--color-accent);">2倍報酬</p>
+        <h4>Pizza</h4>
+        <p style="color: var(--color-accent);">2x Rewards</p>
       </div>
 
       <div class="order-schedule">
         <div class="order-slot">
           <h4>12:00 PM - 6:00 PM</h4>
           <div style="font-size: 2rem; margin: 0.5rem 0;">🍣</div>
-          <p>寿司</p>
-          <small>モチマウスペット</small>
+          <p>Sushi</p>
+          <small>Mochi Mouse Pet</small>
         </div>
         <div class="order-slot">
           <h4>6:00 PM - 12:00 AM</h4>
           <div style="font-size: 2rem; margin: 0.5rem 0;">🎂</div>
-          <p>ケーキ</p>
-          <small>グルメエッグ</small>
+          <p>Cake</p>
+          <small>Gourmet Egg</small>
         </div>
       </div>
     </section>
 
     <!-- Pro Tips -->
     <section id="tips" class="pro-tips">
-      <h2 class="section-title">GAGレシピのプロのコツ</h2>
+      <h2 class="section-title">GAG Recipe Pro Tips</h2>
       <div class="tips-grid">
         <div class="tip-card">
-          <h3 class="tip-title">大きな植物を使用</h3>
-          <p>巨大または変異した作物は、より高いレア度の料理とより良い報酬を与えます！</p>
+          <h3 class="tip-title">Use Large Plants</h3>
+          <p>Giant or mutated crops give higher rarity dishes and better rewards!</p>
         </div>
         <div class="tip-card">
-          <h3 class="tip-title">Chris P.の注文をチェック</h3>
-          <p>適切なGAG料理レシピを彼に与えて、ボーナス報酬と限定アイテムを獲得しましょう。</p>
+          <h3 class="tip-title">Check Chris P.'s Orders</h3>
+          <p>Give him the right GAG recipe dishes to earn bonus rewards and exclusive items.</p>
         </div>
         <div class="tip-card">
-          <h3 class="tip-title">プリズマティック = 最高</h3>
-          <p>ボーンブロッサムや特別な材料を使って、常にプリズマティックGAG料理レシピを目指しましょう。</p>
+          <h3 class="tip-title">Prismatic = Best</h3>
+          <p>Always aim for prismatic GAG recipes using Bone Blossoms and special ingredients.</p>
         </div>
         <div class="tip-card">
-          <h3 class="tip-title">余分な材料OK</h3>
-          <p>空のスロットを任意の果物で埋めても、GAG料理レシピの結果は変わりません。</p>
+          <h3 class="tip-title">Extra Ingredients OK</h3>
+          <p>Filling empty slots with any fruit won't change the GAG recipe result.</p>
         </div>
       </div>
     </section>
@@ -620,9 +641,10 @@
       <img src="assets/images/logo.svg" alt="GAG Recipes" class="footer-logo">
       
               <div class="footer-links">
-          <a href="privacy-policy.html" class="footer-link">プライバシーポリシー</a>
-          <a href="terms-of-service.html" class="footer-link">利用規約</a>
-          <a href="permissions.html" class="footer-link">権限について</a>
+          <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms-of-service.html" class="footer-link">Terms of Service</a>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="contact.html" class="footer-link">Contact</a>
           <a href="#" class="footer-link">GitHub</a>
         </div>
 
@@ -684,7 +706,7 @@
         const grid = document.getElementById('recipe-grid');
         const count = document.querySelector('.recipe-count');
         
-        count.textContent = `${recipes.length}レシピを表示中`;
+        count.textContent = `Showing ${recipes.length} recipes`;
         
         grid.innerHTML = recipes.map(recipe => this.createRecipeCard(recipe)).join('');
       }
@@ -726,8 +748,8 @@
 
             ${recipe.tips ? `
               <div class="recipe-tips">
-                <div class="tips-title">💡 プロのコツ</div>
-                <p>${recipe.tips.ja}</p>
+                <div class="tips-title">💡 Pro Tips</div>
+                <p>${recipe.tips.en || recipe.tips.ja}</p>
               </div>
             ` : ''}
           </div>
@@ -736,23 +758,23 @@
 
       getDifficultyLabel(difficulty) {
         const labels = {
-          easy: '簡単',
-          medium: '普通',
-          hard: '難しい'
+          easy: 'Easy',
+          medium: 'Medium',
+          hard: 'Hard'
         };
         return labels[difficulty] || difficulty;
       }
 
       getAvailabilityText(availability) {
         const texts = {
-          normal: 'ノーマル利用可能',
-          rare: 'レア利用可能',
-          legendary: 'レジェンダリー利用可能',
-          mythical: 'ミシカル利用可能',
-          divine: 'ディバイン利用可能',
-          prismatic: 'プリズマティック利用可能'
+          normal: 'Normal Available',
+          rare: 'Rare Available',
+          legendary: 'Legendary Available',
+          mythical: 'Mythical Available',
+          divine: 'Divine Available',
+          prismatic: 'Prismatic Available'
         };
-        return texts[availability] || '利用可能';
+        return texts[availability] || 'Available';
       }
     }
 
